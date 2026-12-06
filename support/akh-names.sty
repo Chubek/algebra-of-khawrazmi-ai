@@ -1,0 +1,7 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-names}[2026/12/06 v0.1 Historical names and edition consistency]
+\NewDocumentCommand\AKHKhawrazmi{}{\mbox{al-Khwārizmī}}
+\NewDocumentCommand\AKHFullName{}{Muḥammad ibn Mūsā \AKHKhawrazmi}
+\NewDocumentCommand\AKHNamedPerson{mm}{\mbox{#1}%
+  \IfBlankF{#2}{\space(\mbox{#2})}}
+\endinput

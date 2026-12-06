@@ -1,0 +1,9 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-tables}[2026/12/06 v0.1 Book-quality source tables]
+\RequirePackage{array,booktabs}
+\NewDocumentEnvironment{AKHTable}{mmm}{%
+  \begin{table}[tbp]\centering\caption{#2}\label{tab:#1}%
+  \begin{tabular}{#3}\toprule
+}{\bottomrule\end{tabular}\end{table}}
+\NewDocumentCommand\AKHTableHeadEnd{}{\tabularnewline\midrule}
+\endinput

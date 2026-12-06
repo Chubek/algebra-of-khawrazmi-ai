@@ -1,0 +1,5 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-glossary}[2026/12/06 v0.1 Printed editorial glossary]
+\NewDocumentEnvironment{AKHGlossary}{}{\begin{description}\small}{\end{description}}
+\NewDocumentCommand\AKHGlossaryEntry{mmm}{\item[#1]\label{term:#2}#3}
+\endinput

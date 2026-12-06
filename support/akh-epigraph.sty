@@ -1,0 +1,6 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-epigraph}[2026/12/06 v0.1 Epigraph with attribution]
+\NewDocumentCommand\AKHEpigraph{+mm}{%
+  \begin{flushright}\begin{minipage}{.67\linewidth}\itshape #1\par
+  \medskip\raggedleft\normalfont\footnotesize #2\end{minipage}\end{flushright}}
+\endinput

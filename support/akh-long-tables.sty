@@ -1,0 +1,12 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-long-tables}[2026/12/06 v0.1 Multi-page table with repeated headings]
+\RequirePackage{longtable,booktabs}
+\NewDocumentEnvironment{AKHLongTable}{mmmm}{%
+  \begin{longtable}{#3}
+  \caption{#2}\label{tab:#1}\\
+  \toprule #4\\\midrule\endfirsthead
+  \toprule #4\\\midrule\endhead
+  \midrule\endfoot
+  \bottomrule\endlastfoot
+}{\end{longtable}}
+\endinput

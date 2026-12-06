@@ -1,0 +1,5 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-table-notes}[2026/12/06 v0.1 Table markers and notes]
+\NewDocumentCommand\AKHTableMark{m}{\textsuperscript{\normalfont#1}}
+\NewDocumentCommand\AKHTableNote{mm}{\par\smallskip{\footnotesize\noindent\AKHTableMark{#1}\enspace#2\par}}
+\endinput

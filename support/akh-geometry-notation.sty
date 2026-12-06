@@ -1,0 +1,7 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-geometry-notation}[2026/12/06 v0.1 Geometry labels and line segments]
+\RequirePackage{amsmath}
+\NewDocumentCommand\AKHSegment{m}{\ensuremath{\overline{\mathrm{#1}}}}
+\NewDocumentCommand\AKHAngle{m}{\ensuremath{\angle\mathrm{#1}}}
+\NewDocumentCommand\AKHArea{m}{\ensuremath{\operatorname{area}(#1)}}
+\endinput

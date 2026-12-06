@@ -1,0 +1,14 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-source-page}[2026/12/06 v0.1 PDF and printed page anchors]
+\RequirePackage{akh-modes,akh-links}
+\newcommand\AKHCurrentPDFPage{?}
+\newcommand\AKHCurrentPrintedPage{?}
+\NewDocumentCommand\AKHSourcePage{mm}{%
+  \gdef\AKHCurrentPDFPage{#1}\gdef\AKHCurrentPrintedPage{#2}%
+  \typeout{AKH-SOURCE: PDF #1, print #2}%
+  \protected@edef\akh@sourcekey{src:pdf-#1}%
+  \@ifundefined{akh@seen@#1}{%
+    \global\expandafter\let\csname akh@seen@#1\endcsname\@empty
+    \phantomsection\expandafter\label\expandafter{\akh@sourcekey}}{}%
+  \AKHProofOnly{\par\noindent{\small\sffamily PDF #1 / print #2}\par\nobreak}}
+\endinput

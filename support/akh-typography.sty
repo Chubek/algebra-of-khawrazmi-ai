@@ -1,0 +1,9 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-typography}[2026/12/06 v0.1 Spacing and typesetting defaults]
+\RequirePackage{microtype}
+\NewDocumentCommand\AKHTypography{}{%
+  \setlength{\emergencystretch}{2em}%
+  \setlength{\parindent}{1.15em}%
+  \setlength{\parskip}{0pt plus .6pt}%
+  \widowpenalty=7000 \clubpenalty=7000 \raggedbottom}
+\endinput

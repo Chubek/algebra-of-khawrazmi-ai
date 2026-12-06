@@ -1,0 +1,6 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-equations}[2026/12/06 v0.1 Numbered and aligned equations]
+\RequirePackage{amsmath}
+\NewDocumentEnvironment{AKHEquation}{m}{\begin{equation}\label{eq:#1}}{\end{equation}}
+\NewDocumentEnvironment{AKHAligned}{}{\begin{aligned}}{\end{aligned}}
+\endinput

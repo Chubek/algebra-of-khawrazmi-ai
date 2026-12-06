@@ -1,0 +1,6 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-captions}[2026/12/06 v0.1 Caption formatting for figures and tables]
+\NewDocumentCommand\AKHCaption{omm}{%
+  \IfValueTF{#1}{\caption[#1]{#2}}{\caption{#2}}\label{#3}}
+\NewDocumentCommand\AKHCaptionNote{m}{\par\smallskip{\footnotesize #1\par}}
+\endinput

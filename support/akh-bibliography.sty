@@ -1,0 +1,5 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-bibliography}[2026/12/06 v0.1 Self-contained bibliography wrappers]
+\NewDocumentEnvironment{AKHBibliography}{O{99}}{\begin{thebibliography}{#1}}{\end{thebibliography}}
+\NewDocumentCommand\AKHReferenceEntry{mmmm}{\bibitem{#1}#2. \emph{#3}. #4.}
+\endinput

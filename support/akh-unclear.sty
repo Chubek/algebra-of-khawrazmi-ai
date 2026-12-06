@@ -1,0 +1,7 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-unclear}[2026/12/06 v0.1 Visible unresolved readings and audit log]
+\RequirePackage{akh-palette}
+\NewDocumentCommand\AKHUnclear{mm}{%
+  \typeout{AKH-UNRESOLVED: \detokenize{#1}}%
+  \textcolor{AKHEditorial}{[unclear at #1: #2]}}
+\endinput

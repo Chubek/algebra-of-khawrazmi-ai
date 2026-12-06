@@ -1,0 +1,61 @@
+package	purpose
+akh-palette	Edition and proof colors
+akh-modes	Editorial proof mode
+akh-page-layout	Print page geometry
+akh-running-heads	Running heads and folios
+akh-typography	Spacing and typesetting defaults
+akh-links	PDF links and metadata
+akh-title	Edition title page
+akh-frontmatter	Unnumbered front chapters
+akh-chapter	Stable chapter and section labels
+akh-epigraph	Epigraph with attribution
+akh-source-page	PDF and printed page anchors
+akh-source-ref	Hyperlinks to source page anchors
+akh-source-locus	Precise source line or region references
+akh-source-quote	Original-source quotation block
+akh-paragraph-id	Stable translation paragraph IDs
+akh-quotation	Nested prose quotations
+akh-prose	Historical mathematical prose
+akh-translator-notes	Marked translator footnotes
+akh-editor-notes	Editorial blocks distinct from the translation
+akh-apparatus	Source reading and alternate rendering
+akh-unclear	Visible unresolved readings and audit log
+akh-omissions	Explicit omissions and illegibility
+akh-supplied	Supplied and corrected wording
+akh-review	Harness review flags and unpublished scaffolds
+akh-bidi	Optional Persian typesetting
+akh-transliteration	Transliteration spans and glossary display
+akh-names	Historical names and edition consistency
+akh-source-dates	Qualified historical dates
+akh-terms	Historical algebra term vocabulary
+akh-glossary	Printed editorial glossary
+akh-math-notation	Common formula notation
+akh-algebra	Editorial polynomial forms
+akh-equations	Numbered and aligned equations
+akh-modern-reading	Explicit modern notation editorial layer
+akh-geometry-notation	Geometry labels and line segments
+akh-quantities	Mixed fractions and historical units
+akh-examples	Numbered translated examples
+akh-problems	Problem and answer headings
+akh-derivation	Editorial derivation steps
+akh-proofs	Short geometry proof blocks
+akh-figure-assets	Figure inclusion and missing-asset flags
+akh-source-figures	Facsimile figures with scan provenance
+akh-redrawn-figures	Redrawn figure with explicit provenance
+akh-figure-labels	Stable diagram labels and crosswalks
+akh-figure-pairs	Side-by-side visual comparisons
+akh-captions	Caption formatting for figures and tables
+akh-tables	Book-quality source tables
+akh-long-tables	Multi-page table with repeated headings
+akh-table-notes	Table markers and notes
+akh-references	Typed cross-references
+akh-bibliography	Self-contained bibliography wrappers
+akh-witnesses	Edition and witness catalogue
+akh-credits	Translation and production credits
+akh-colophon	Colophon and edition identifiers
+akh-appendices	Labeled appendices
+akh-index-terms	Separate subject index utility
+akh-index-names	Names index entries with explicit sort keys
+akh-checklists	Review checklist environment
+akh-change-log	Dated editorial change log
+akh-parallel-prose	Paragraph-level source and translation comparison

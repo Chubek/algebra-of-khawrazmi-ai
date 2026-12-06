@@ -1,0 +1,7 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-source-figures}[2026/12/06 v0.1 Facsimile figures with scan provenance]
+\RequirePackage{akh-figure-assets}
+\NewDocumentCommand\AKHSourceFigure{mmmm}{%
+  \begin{figure}[tbp]\centering\AKHImage{#2}%
+  \caption{#3\space(Source PDF p.~#4.)}\label{fig:#1}\end{figure}}
+\endinput

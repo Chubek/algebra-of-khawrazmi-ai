@@ -1,0 +1,5 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-redrawn-figures}[2026/12/06 v0.1 Redrawn figure with explicit provenance]
+\NewDocumentEnvironment{AKHRedrawnFigure}{mmm}{\begin{figure}[tbp]\centering}%
+  {\caption{#2\space(Redrawn from source PDF p.~#3.)}\label{fig:#1}\end{figure}}
+\endinput

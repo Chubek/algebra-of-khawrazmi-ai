@@ -1,0 +1,5 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-appendices}[2026/12/06 v0.1 Labeled appendices]
+\NewDocumentCommand\AKHAppendix{mm}{\chapter{#2}\label{app:#1}}
+\NewDocumentCommand\AKHAppendixRef{m}{Appendix~\ref{app:#1}}
+\endinput

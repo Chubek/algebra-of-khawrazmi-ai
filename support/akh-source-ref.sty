@@ -1,0 +1,6 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-source-ref}[2026/12/06 v0.1 Hyperlinks to source page anchors]
+\RequirePackage{akh-source-page}
+\NewDocumentCommand\AKHSourceRef{m}{\hyperref[src:pdf-#1]{source PDF p.~#1}}
+\NewDocumentCommand\AKHSourceRange{mm}{\AKHSourceRef{#1}--\AKHSourceRef{#2}}
+\endinput

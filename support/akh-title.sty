@@ -1,0 +1,9 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-title}[2026/12/06 v0.1 Edition title page]
+\NewDocumentCommand\AKHTitlePage{mmmm}{%
+  \begin{titlepage}\centering\vspace*{.16\textheight}
+  {\Huge\bfseries #1\par}\vspace{1.5em}
+  {\Large #2\par}\vspace{1em}{\large #3\par}
+  \vfill{\small #4\par}
+  \end{titlepage}}
+\endinput

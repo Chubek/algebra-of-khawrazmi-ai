@@ -1,0 +1,19 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-bidi}[2026/12/06 v0.1 Optional Persian typesetting]
+\newif\ifAKHPersian
+\DeclareOption{persian}{\AKHPersiantrue}
+\ProcessOptions\relax
+\ifAKHPersian
+  \RequirePackage{fontspec}
+  \RequirePackage[english,bidi=basic]{babel}
+  \babelprovide[import]{persian}
+  \IfFontExistsTF{Amiri}{\babelfont[persian]{rm}{Amiri}}{%
+    \IfFontExistsTF{Noto Naskh Arabic}{\babelfont[persian]{rm}{Noto Naskh Arabic}}{%
+      \PackageError{akh-bidi}{Install Amiri or Noto Naskh Arabic}{A Persian typeface is required with option persian.}}}
+  \NewDocumentCommand\AKHPersianText{m}{\foreignlanguage{persian}{#1}}
+  \NewDocumentEnvironment{AKHPersianBlock}{}{\begin{otherlanguage}{persian}}{\end{otherlanguage}}
+\else
+  \NewDocumentCommand\AKHPersianText{m}{\PackageError{akh-bidi}{Persian typesetting not enabled}{Pass option persian to the class.}}
+  \NewDocumentEnvironment{AKHPersianBlock}{}{\PackageError{akh-bidi}{Persian typesetting not enabled}{Pass option persian to the class.}}{}
+\fi
+\endinput

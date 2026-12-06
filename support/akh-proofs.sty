@@ -1,0 +1,7 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-proofs}[2026/12/06 v0.1 Short geometry proof blocks]
+\RequirePackage{amssymb}
+\NewDocumentEnvironment{AKHGeometryProof}{o}{%
+  \par\medskip\noindent\textit{\IfValueTF{#1}{#1}{Geometric proof}.}\enspace}%
+  {\unskip\nobreak\hfill\(\square\)\par\medskip}
+\endinput

@@ -1,0 +1,6 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-links}[2026/12/06 v0.1 PDF links and metadata]
+\RequirePackage{akh-palette,hyperref}
+\hypersetup{unicode,colorlinks,linkcolor=AKHAccent,urlcolor=AKHAccent,citecolor=AKHAccent}
+\NewDocumentCommand\AKHPDFMetadata{mmm}{\hypersetup{pdftitle={#1},pdfauthor={#2},pdfsubject={#3}}}
+\endinput

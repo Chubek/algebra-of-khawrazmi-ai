@@ -1,0 +1,8 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-references}[2026/12/06 v0.1 Typed cross-references]
+\RequirePackage{amsmath}
+\NewDocumentCommand\AKHChapterRef{m}{Chapter~\ref{ch:#1}}
+\NewDocumentCommand\AKHFigureRef{m}{Figure~\ref{fig:#1}}
+\NewDocumentCommand\AKHTableRef{m}{Table~\ref{tab:#1}}
+\NewDocumentCommand\AKHEqRef{m}{\eqref{eq:#1}}
+\endinput

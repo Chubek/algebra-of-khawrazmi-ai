@@ -1,0 +1,8 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-index-terms}[2026/12/06 v0.1 Separate subject index utility]
+\RequirePackage{makeidx}
+\newif\ifAKHIndexEnabled
+\NewDocumentCommand\AKHEnableIndex{}{\makeindex\AKHIndexEnabledtrue}
+\NewDocumentCommand\AKHIndexTerm{m}{\ifAKHIndexEnabled\index{#1}\fi}
+\NewDocumentCommand\AKHPrintIndex{}{\ifAKHIndexEnabled\printindex\fi}
+\endinput

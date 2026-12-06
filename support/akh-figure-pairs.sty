@@ -1,0 +1,6 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-figure-pairs}[2026/12/06 v0.1 Side-by-side visual comparisons]
+\NewDocumentCommand\AKHFigurePair{+m+m}{%
+  \begin{minipage}[t]{.48\linewidth}\centering #1\end{minipage}\hfill
+  \begin{minipage}[t]{.48\linewidth}\centering #2\end{minipage}}
+\endinput

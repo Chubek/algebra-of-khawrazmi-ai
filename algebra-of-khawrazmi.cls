@@ -1,0 +1,21 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesClass{algebra-of-khawrazmi}[2026/12/06 v0.1 Translation edition]
+\RequirePackage{iftex}
+\RequireLuaTeX
+\newif\ifakh@classproof
+\newif\ifakh@reading
+\DeclareOption{proof}{\akh@classprooftrue}
+\DeclareOption{final}{\akh@classprooffalse}
+\DeclareOption{reading}{\akh@readingtrue\PassOptionsToClass{oneside,openany}{book}}
+\DeclareOption{persian}{\PassOptionsToPackage{persian}{akh-bidi}}
+\DeclareOption*{\PassOptionsToClass{\CurrentOption}{book}}
+\ProcessOptions*\relax
+\LoadClass[a4paper,11pt]{book}
+\RequirePackage{fontspec}
+\RequirePackage{akh-palette,akh-modes,akh-page-layout,akh-bidi,akh-links}
+\input{akh-packages.tex}
+\ifakh@classproof\AKHProofOn\fi
+\ifakh@reading\AKHReadingLayout\else\AKHPrintLayout\fi
+\AKHRunningHeads
+\AKHTypography
+\endinput

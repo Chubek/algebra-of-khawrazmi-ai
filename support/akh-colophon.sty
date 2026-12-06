@@ -1,0 +1,5 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-colophon}[2026/12/06 v0.1 Colophon and edition identifiers]
+\NewDocumentEnvironment{AKHColophon}{}{\par\smallskip\begin{quote}\small}{\end{quote}}
+\NewDocumentCommand\AKHBuildID{m}{\texttt{\detokenize{#1}}}
+\endinput

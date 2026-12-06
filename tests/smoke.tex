@@ -1,0 +1,35 @@
+\documentclass[reading,proof]{algebra-of-khawrazmi}
+\begin{document}
+\AKHChapter{test}{Synthetic layout test}
+\AKHSourcePage{52}{49}
+\AKHParagraph{layout-test}
+Terms: \AKHRootTerm, \AKHSquareTerm, \AKHNumberTerm.
+A source reference: \AKHSourceRef{52}. A geometry label: \AKHSegment{AB}.
+\AKHSourcePage{52}{49} % Repeated anchor must not produce duplicate labels.
+\begin{AKHModern}
+  This is invented test content, not published translation.
+  \begin{AKHEquation}{test}
+    \begin{AKHAligned} (x+1)^2 &= 4 \\ x+1 &= 2 \end{AKHAligned}
+  \end{AKHEquation}
+\end{AKHModern}
+See \AKHEqRef{test}. \AKHTranslatorNote{Translator's test note.}
+\begin{AKHExample}{scratch}{A test example}
+\AKHMixed{2}{1}{4}.
+\end{AKHExample}
+\begin{AKHGeometryProof}
+A proof example.
+\end{AKHGeometryProof}
+\begin{AKHRedrawnFigure}{sample}{A schematic region}{52}
+\rule{1.5cm}{1.5cm}
+\end{AKHRedrawnFigure}
+\begin{AKHTable}{sample}{A two-column test}{ll}
+Term & Value\AKHTableHeadEnd
+a & 2 \\
+\end{AKHTable}
+\clearpage
+\begin{AKHLongTable}{long}{Repeated headings}{ll}{Term & Value}
+b & 3 \\
+c & 4 \\
+\end{AKHLongTable}
+See \AKHFigureRef{sample}, \AKHTableRef{sample}, and \AKHTableRef{long}.
+\end{document}

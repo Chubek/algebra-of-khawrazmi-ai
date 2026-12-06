@@ -1,0 +1,7 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-modes}[2026/12/06 v0.1 Editorial proof mode]
+\newif\ifAKHProof
+\NewDocumentCommand\AKHProofOn{}{\AKHProoftrue}
+\NewDocumentCommand\AKHProofOff{}{\AKHProoffalse}
+\NewDocumentCommand\AKHProofOnly{+m}{\ifAKHProof#1\fi}
+\endinput

@@ -1,0 +1,14 @@
+# Explicitly loaded with latexmk -r .latexmk by the Makefile.
+my $incoming_texinputs = $ENV{'TEXINPUTS'} // '';
+$ENV{'TEXINPUTS'} = './support//:' . $incoming_texinputs . ':';
+$pdf_mode = 4;
+$lualatex = 'lualatex -no-shell-escape %O %S';
+$out_dir = 'build';
+# Keep Lua font caches writable in locked-down workspaces.
+if (!length($ENV{'TEXMFCACHE'} // '')) {
+    require File::Path;
+    File::Path::make_path('build/texcache');
+    $ENV{'TEXMFCACHE'} = 'build/texcache';
+}
+$max_repeat = 6;
+$recorder = 1;

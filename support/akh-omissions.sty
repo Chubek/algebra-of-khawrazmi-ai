@@ -1,0 +1,6 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-omissions}[2026/12/06 v0.1 Explicit omissions and illegibility]
+\RequirePackage{akh-unclear}
+\NewDocumentCommand\AKHLacuna{mm}{\AKHUnclear{#1}{#2 illegible}}
+\NewDocumentCommand\AKHOmitted{m}{\textup{[omitted: #1]}}
+\endinput

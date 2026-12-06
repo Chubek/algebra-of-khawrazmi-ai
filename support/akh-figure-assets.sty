@@ -1,0 +1,8 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-figure-assets}[2026/12/06 v0.1 Figure inclusion and missing-asset flags]
+\RequirePackage{graphicx,akh-review}
+\NewDocumentCommand\AKHImage{O{width=.86\linewidth}m}{%
+  \IfFileExists{#2}{\includegraphics[#1]{#2}}{%
+    \AKHReviewFlag{image}{Missing \detokenize{#2}}%
+    \fbox{\parbox[c][18mm][c]{.75\linewidth}{\centering Missing asset: \texttt{\detokenize{#2}}}}}}
+\endinput

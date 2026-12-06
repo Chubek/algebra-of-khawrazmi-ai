@@ -1,0 +1,6 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-source-locus}[2026/12/06 v0.1 Precise source line or region references]
+\RequirePackage{akh-source-page}
+\NewDocumentCommand\AKHLocus{mmm}{PDF~#1 (printed~#2), #3}
+\NewDocumentCommand\AKHHere{m}{\AKHLocus{\AKHCurrentPDFPage}{\AKHCurrentPrintedPage}{#1}}
+\endinput

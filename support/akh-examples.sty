@@ -1,0 +1,9 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-examples}[2026/12/06 v0.1 Numbered translated examples]
+\newcounter{akhcase}[chapter]
+\renewcommand\theakhcase{\thechapter.\arabic{akhcase}}
+\NewDocumentEnvironment{AKHExample}{mm}{%
+  \par\addvspace{\medskipamount}\refstepcounter{akhcase}\label{ex:#1}%
+  \noindent\textbf{Example \theakhcase: #2.}\enspace\ignorespaces}%
+  {\par\addvspace{\medskipamount}}
+\endinput

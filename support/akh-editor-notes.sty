@@ -1,0 +1,6 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{akh-editor-notes}[2026/12/06 v0.1 Editorial blocks distinct from the translation]
+\NewDocumentEnvironment{AKHEditorialNote}{o}{%
+  \begin{quote}\small\noindent\textbf{Editorial note%
+  \IfValueT{#1}{: #1}.}\enspace}{\end{quote}}
+\endinput
