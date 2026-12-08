@@ -1,13 +1,22 @@
 % English translation edition root. See AGENTS.md before drafting chapters.
 \documentclass[proof]{algebra-of-khawrazmi}
-\usepackage{tikz}
+\usepackage{graphicx,tikz}
 \input{figures/drawing-styles}
 \usepackage{algpseudocode}
 % Add class option "persian" only when using \AKHPersianText or AKHPersianBlock.
 \AKHPDFMetadata{The Algebra of al-Khwārizmī}{Muḥammad ibn Mūsā al-Khwārizmī}%
   {English translation project based on the Persian scanned edition}
 \begin{document}
+% Ship the cover at paper size, without changing the manuscript geometry.
+% Leave anchors disabled through the blank verso, if the class inserts one.
+\hypersetup{pageanchor=false}
+\thispagestyle{empty}
+\AddToHookNext{shipout/background}{%
+  \put(0,-\paperheight){%
+    \includegraphics[width=\paperwidth,height=\paperheight]{figures/book-cover.jpg}}}
+\null\clearpage
 \frontmatter
+\hypersetup{pageanchor=true}
 \AKHTitlePage{The Algebra of al-Khwārizmī}{\AKHFullName}%
   {English Translation Project}{Working manuscript}
 \input{frontmatter/edition-note}
