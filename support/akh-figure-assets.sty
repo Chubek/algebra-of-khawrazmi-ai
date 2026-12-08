@@ -1,8 +1,22 @@
 \NeedsTeXFormat{LaTeX2e}[2020/10/01]
-\ProvidesPackage{akh-figure-assets}[2026/12/06 v0.1 Figure inclusion and missing-asset flags]
+\ProvidesPackage{akh-figure-assets}[2026/12/08 v0.2 Figure inclusion and missing-asset flags]
 \RequirePackage{graphicx,akh-review}
+\newif\ifakh@imagefound
 \NewDocumentCommand\AKHImage{O{width=.86\linewidth}m}{%
-  \IfFileExists{#2}{\includegraphics[#1]{#2}}{%
+  \begingroup
+  % Use graphicx's search path and extension order for the missing-asset check.
+  \let\input@path\Ginput@path
+  \IfFileExists{#2}{\akh@imagefoundtrue}{%
+    \akh@imagefoundfalse
+    \@for\akh@imageextension:=\Gin@extensions\do{%
+      \ifakh@imagefound\else
+        \IfFileExists{#2\akh@imageextension}{\akh@imagefoundtrue}{}%
+      \fi}}%
+  \ifakh@imagefound
+    \includegraphics[#1]{#2}%
+  \else
     \AKHReviewFlag{image}{Missing \detokenize{#2}}%
-    \fbox{\parbox[c][18mm][c]{.75\linewidth}{\centering Missing asset: \texttt{\detokenize{#2}}}}}}
+    \fbox{\parbox[c][18mm][c]{.75\linewidth}{\centering Missing asset: \texttt{\detokenize{#2}}}}%
+  \fi
+  \endgroup}
 \endinput

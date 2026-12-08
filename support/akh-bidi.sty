@@ -1,5 +1,5 @@
 \NeedsTeXFormat{LaTeX2e}[2020/10/01]
-\ProvidesPackage{akh-bidi}[2026/12/06 v0.1 Optional Persian typesetting]
+\ProvidesPackage{akh-bidi}[2026/12/08 v0.2 Optional Persian typesetting]
 \newif\ifAKHPersian
 \DeclareOption{persian}{\AKHPersiantrue}
 \ProcessOptions\relax
@@ -11,7 +11,9 @@
     \IfFontExistsTF{Noto Naskh Arabic}{\babelfont[persian]{rm}{Noto Naskh Arabic}}{%
       \PackageError{akh-bidi}{Install Amiri or Noto Naskh Arabic}{A Persian typeface is required with option persian.}}}
   \NewDocumentCommand\AKHPersianText{m}{\foreignlanguage{persian}{#1}}
-  \NewDocumentEnvironment{AKHPersianBlock}{}{\begin{otherlanguage}{persian}}{\end{otherlanguage}}
+  % Finish each paragraph while its own language and direction are still active.
+  \NewDocumentEnvironment{AKHPersianBlock}{}{%
+    \par\begin{otherlanguage}{persian}}{\par\end{otherlanguage}}
 \else
   \NewDocumentCommand\AKHPersianText{m}{\PackageError{akh-bidi}{Persian typesetting not enabled}{Pass option persian to the class.}}
   \NewDocumentEnvironment{AKHPersianBlock}{}{\PackageError{akh-bidi}{Persian typesetting not enabled}{Pass option persian to the class.}}{}

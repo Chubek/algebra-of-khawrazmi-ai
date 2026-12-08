@@ -3,7 +3,7 @@
 \RequirePackage{akh-modes}
 \NewDocumentCommand\AKHReviewFlag{mm}{%
   \typeout{AKH-UNRESOLVED: \detokenize{#1}}%
-  \AKHProofOnly{\par\noindent\small Review #1: #2\par}}
+  \AKHProofOnly{\par{\noindent\small Review #1: #2\par}}}
 \NewDocumentCommand\AKHPlaceholder{m}{\typeout{AKH-UNRESOLVED: scaffold}%
   \begin{quote}\itshape #1\end{quote}}
 \endinput

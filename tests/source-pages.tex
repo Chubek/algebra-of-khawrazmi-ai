@@ -1,0 +1,17 @@
+\ifdefined\ShowSourcePages
+  \PassOptionsToClass{sourcepages}{algebra-of-khawrazmi}
+\fi
+\documentclass[reading,proof]{algebra-of-khawrazmi}
+\begin{document}
+\AKHSourcePage{987}{654}
+\AKHSourcePage{987}{654}
+Source reference: \AKHSourceRef{987}.
+\ifdefined\ShowSourcePages
+  \AKHSourcePagesOff
+  \AKHSourcePage{988}{655}
+\else
+  \AKHSourcePagesOn
+  \AKHSourcePage{988}{655}
+\fi
+Second reference: \AKHSourceRef{988}.
+\end{document}

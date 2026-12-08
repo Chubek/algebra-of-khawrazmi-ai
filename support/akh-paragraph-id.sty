@@ -1,7 +1,11 @@
 \NeedsTeXFormat{LaTeX2e}[2020/10/01]
 \ProvidesPackage{akh-paragraph-id}[2026/12/06 v0.1 Stable translation paragraph IDs]
 \RequirePackage{akh-modes,akh-links}
-\NewDocumentCommand\AKHParagraph{m}{\par\phantomsection\label{par:#1}%
-  \AKHProofOnly{\noindent\textsf{\footnotesize[#1]}\quad}\ignorespaces}
+\NewDocumentCommand\AKHParagraph{m}{\par
+  % Start the paragraph before placing its anchor so a page break cannot
+  % leave the anchor on the preceding page. Preserve proof-mode indentation.
+  \ifAKHProof\noindent\else\leavevmode\fi
+  \phantomsection\label{par:#1}%
+  \AKHProofOnly{\textsf{\footnotesize[#1]}\quad}\ignorespaces}
 \NewDocumentCommand\AKHParagraphRef{m}{\hyperref[par:#1]{paragraph~#1}}
 \endinput

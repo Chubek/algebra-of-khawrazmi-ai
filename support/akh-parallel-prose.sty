@@ -1,6 +1,7 @@
 \NeedsTeXFormat{LaTeX2e}[2020/10/01]
 \ProvidesPackage{akh-parallel-prose}[2026/12/06 v0.1 Paragraph-level source and translation comparison]
 \NewDocumentCommand\AKHParallel{+m+m}{%
-  \begin{minipage}[t]{.48\linewidth}\raggedright #1\end{minipage}\hfill
+  \par\noindent
+  \begin{minipage}[t]{.48\linewidth}\raggedright #1\end{minipage}\hfill%
   \begin{minipage}[t]{.48\linewidth}\raggedright #2\end{minipage}\par}
 \endinput

@@ -14,10 +14,13 @@ check: pdf
 	$(LATEXMK) $(COMMON) -jobname=akh-smoke tests/smoke.tex
 	@awk '/^INPUT .*support\/akh-.*\.sty$$/ && !seen[$$0]++{n++} END{if(n!=60)exit 1}' build/akh-smoke.fls
 	@! grep -Eq 'LaTeX Warning: (There were undefined|Hyper reference .* undefined|Reference .* undefined|Citation .* undefined|Label .* multiply defined)|Missing character:' build/akh-smoke.log
+	sh tests/check-source-pages.sh
+	sh tests/check-support-regressions.sh
 
 check-persian:
 	$(LATEXMK) $(COMMON) -jobname=akh-persian tests/persian.tex
 	@! grep -q 'Missing character:' build/akh-persian.log
+	AKH_TEST_PERSIAN=1 sh tests/check-support-regressions.sh
 
 release: check
 	@if grep -q 'AKH-UNRESOLVED:' build/algebra-of-khawrazmi.log; then \

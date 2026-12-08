@@ -1,6 +1,8 @@
 \NeedsTeXFormat{LaTeX2e}[2020/10/01]
-\ProvidesPackage{akh-figure-pairs}[2026/12/06 v0.1 Side-by-side visual comparisons]
+\ProvidesPackage{akh-figure-pairs}[2026/12/08 v0.2 Side-by-side visual comparisons]
+% A zero skip gives each panel a top reference point, including images.
 \NewDocumentCommand\AKHFigurePair{+m+m}{%
-  \begin{minipage}[t]{.48\linewidth}\centering #1\end{minipage}\hfill
-  \begin{minipage}[t]{.48\linewidth}\centering #2\end{minipage}}
+  \ifvmode\noindent\fi
+  \begin{minipage}[t]{.48\linewidth}\vspace{0pt}\centering #1\end{minipage}\hfill
+  \begin{minipage}[t]{.48\linewidth}\vspace{0pt}\centering #2\end{minipage}}
 \endinput

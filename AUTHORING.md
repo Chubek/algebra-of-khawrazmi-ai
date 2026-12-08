@@ -24,6 +24,9 @@ Give each paragraph, equation, figure and table a stable ID. IDs should not
 depend on the eventual printed folio in the English edition. If you have to
 resume the same original page in a second place, repeating \AKHSourcePage
 keeps the first page anchor and updates the local source context.
+Source-page markers are hidden by default. Use the `sourcepages` class
+option to display them, or switch them locally with `\AKHSourcePagesOn`
+and `\AKHSourcePagesOff`; neither setting disables anchors or source context.
 
 ## Figures and tables
 

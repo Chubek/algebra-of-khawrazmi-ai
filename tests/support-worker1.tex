@@ -1,0 +1,107 @@
+% Run LuaLaTeX twice FROM a private build directory, with the repository and
+% support/ on TEXINPUTS. This test creates tiny image fixtures in that directory.
+% Pass the persian class option before input to exercise the block assertions.
+\documentclass[reading]{algebra-of-khawrazmi}
+\directlua{
+  local dir = tex.jobname .. "-assets"
+  lfs.mkdir(dir)
+  local hex = "89504e470d0a1a0a0000000d49484452000000080000000808020000004b6d29dc0000001149444154789c6350f70dc28a18869604004d253181f5df340c0000000049454e44ae426082"
+  local bytes = hex:gsub("..", function(pair)
+    return string.char(tonumber(pair, 16))
+  end)
+  for _, name in ipairs({"worker1 image.png", "worker1 image.scan.png"}) do
+    local file = assert(io.open(dir .. "/" .. name, "wb"))
+    file:write(bytes)
+    file:close()
+  end
+}
+\graphicspath{{worker1-no-such-directory/}{\jobname-assets/}}
+\DeclareGraphicsExtensions{.pdf,.png}
+\newcommand\AKHWorkerAssertPDFString[2]{%
+  \begingroup
+  \pdfstringdef\AKHWorkerActual{#1}%
+  \pdfstringdef\AKHWorkerExpected{#2}%
+  \ifx\AKHWorkerActual\AKHWorkerExpected\else
+    \PackageError{support-worker1}{Name lost or changed in a PDF string}%
+      {Actual input: \detokenize{#1}}%
+  \fi
+  \endgroup}
+\AKHWorkerAssertPDFString{\AKHKhawrazmi}{al-Khwārizmī}
+\AKHWorkerAssertPDFString{\AKHFullName}{Muḥammad ibn Mūsā al-Khwārizmī}
+\AKHWorkerAssertPDFString{\AKHNamedPerson{A scholar}{editor}}{A scholar (editor)}
+\AKHWorkerAssertPDFString{\AKHNamedPerson{A scholar}{}}{A scholar}
+\AKHWorkerAssertPDFString{\AKHNamedPerson{A scholar}{   }}{A scholar}
+\AKHPDFMetadata{\AKHFullName}{\AKHNamedPerson{A scholar}{editor}}{\AKHKhawrazmi}
+
+\newcount\AKHWorkerMissing
+\NewCommandCopy\AKHWorkerReviewFlag\AKHReviewFlag
+\RenewDocumentCommand\AKHReviewFlag{mm}{%
+  \global\advance\AKHWorkerMissing by 1
+  \AKHWorkerReviewFlag{#1}{#2}}
+\newsavebox\AKHWorkerPairNoIndent
+\newsavebox\AKHWorkerPairIndent
+\newcommand\AKHWorkerPairProbe{%
+  \AKHFigurePair{\rule{\linewidth}{8pt}}{\rule{\linewidth}{8pt}}\par}
+
+\begin{document}
+\AKHChapter{worker1}{\AKHFullName}
+\AKHSection{worker1-person}{\AKHNamedPerson{A scholar}{editor}}
+These are synthetic package regressions, not translated source material.
+
+\setbox\AKHWorkerPairNoIndent=\vbox{%
+  \hsize=200pt\linewidth=200pt\parindent=0pt
+  Introductory paragraph.\par\AKHWorkerPairProbe}
+\setbox\AKHWorkerPairIndent=\vbox{%
+  \hsize=200pt\linewidth=200pt\parindent=30pt
+  Introductory paragraph.\par\AKHWorkerPairProbe}
+\ifdim\ht\AKHWorkerPairNoIndent=\ht\AKHWorkerPairIndent\else
+  \PackageError{support-worker1}{Figure pair wrapped after an indent}%
+    {Both panels must remain on the same line.}%
+\fi
+\setbox\AKHWorkerPairNoIndent=\hbox{%
+  \AKHFigurePair{\rule{20mm}{10mm}}{\rule{20mm}{20mm}}}
+\ifdim\ht\AKHWorkerPairNoIndent>1pt
+  \PackageError{support-worker1}{Figure pair is not aligned at its top}%
+    {Unequal panels must start at the same vertical position.}%
+\fi
+\par\medskip
+\AKHFigurePair{\rule{20mm}{10mm}}{\rule{20mm}{20mm}}
+\par\medskip
+
+% Exact names, omitted extensions, spaces, dotted basenames, and macro input.
+\noindent
+\AKHImage[width=10mm]{worker1 image.png}\quad
+\AKHImage[width=10mm]{worker1 image}\quad
+\AKHImage[width=10mm]{worker1 image.scan}\quad
+\def\AKHWorkerAsset{worker1 image}%
+\AKHImage[width=10mm]{\AKHWorkerAsset}\quad
+\AKHImage[width=10mm]{\jobname-assets/worker1 image.png}
+\par
+\ifnum\AKHWorkerMissing=0\else
+  \PackageError{support-worker1}{Existing graphics were flagged missing}%
+    {Check graphicspath and the declared graphics extensions.}%
+\fi
+
+% This one missing image must retain its placeholder and release-blocking flag.
+\AKHImage{worker1-intentionally-missing.png}\par
+\ifnum\AKHWorkerMissing=1\else
+  \PackageError{support-worker1}{Missing-asset flag count is incorrect}%
+    {Exactly one intentionally missing image is expected.}%
+\fi
+\ifAKHPersian
+  \noindent English before the Persian block.
+  \begin{AKHPersianBlock}
+    \ifhmode
+      \PackageError{support-worker1}{Persian block did not end the preceding paragraph}%
+        {Block text must begin in a new paragraph.}%
+    \fi
+    محمد بن موسی خوارزمی
+  \end{AKHPersianBlock}
+  \ifhmode
+    \PackageError{support-worker1}{Persian block left its paragraph open}%
+      {The Persian paragraph must finish before English resumes.}%
+  \fi
+  English after the Persian block.
+\fi
+\typeout{AKH-WORKER1: all regression assertions passed}
+\end{document}

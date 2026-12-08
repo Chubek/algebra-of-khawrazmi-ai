@@ -4,10 +4,12 @@
 \RequireLuaTeX
 \newif\ifakh@classproof
 \newif\ifakh@reading
+\newif\ifakh@sourcepages
 \DeclareOption{proof}{\akh@classprooftrue}
 \DeclareOption{final}{\akh@classprooffalse}
 \DeclareOption{reading}{\akh@readingtrue\PassOptionsToClass{oneside,openany}{book}}
 \DeclareOption{persian}{\PassOptionsToPackage{persian}{akh-bidi}}
+\DeclareOption{sourcepages}{\akh@sourcepagestrue}
 \DeclareOption*{\PassOptionsToClass{\CurrentOption}{book}}
 \ProcessOptions*\relax
 \LoadClass[a4paper,11pt]{book}
@@ -15,6 +17,7 @@
 \RequirePackage{akh-palette,akh-modes,akh-page-layout,akh-bidi,akh-links}
 \input{akh-packages.tex}
 \ifakh@classproof\AKHProofOn\fi
+\ifakh@sourcepages\AKHSourcePagesOn\fi
 \ifakh@reading\AKHReadingLayout\else\AKHPrintLayout\fi
 \AKHRunningHeads
 \AKHTypography

@@ -1,0 +1,24 @@
+\documentclass[reading,proof]{algebra-of-khawrazmi}
+\begin{document}
+\makeatletter
+\edef\AKHFontBefore{\f@size}
+\AKHReviewFlag{test}{A synthetic review flag.}
+\edef\AKHFontAfter{\f@size}
+\ifx\AKHFontBefore\AKHFontAfter\else
+  \PackageError{support-worker2}{Review flag changed the surrounding font size}{}
+\fi
+\makeatother
+\AKHTerm{First term}{support-test-first}
+\AKHTerm{Second term}{support-test-second}
+\AKHParallel{First column.}{Second column.}
+% Force a break between the vertical material and the next paragraph.
+\clearpage
+\noindent Page before the boundary.\par
+\vspace*{\textheight}
+\AKHParagraph{worker2-boundary}Boundary paragraph.\label{worker2-boundary-text}
+\ifnum\getpagerefnumber{par:worker2-boundary}=\getpagerefnumber{worker2-boundary-text}\relax
+\else
+  \PackageError{support-worker2}{Paragraph anchor is on a different page from its text}{}
+\fi
+\typeout{AKH-WORKER2: all regression assertions passed}
+\end{document}

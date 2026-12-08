@@ -7,10 +7,11 @@ conventions that must stay identical across chapters.
 ## Scope of this pass
 
 The work covers the algebra proper of the Persian edition:
-printed pages 35–172 (PDF pages 38–175 of `algebra-of-khawrazmi-fa.pdf`).
-That is Khwārizmī's introduction and the chapters through the Book of
-Legacies. The modern translator's preface (printed 7–32), the back matter and
-the facsimiles are a later pass and are not assigned now.
+printed pages 35–200 (PDF pages 38–203 of `algebra-of-khawrazmi-fa.pdf`).
+That is Khwārizmī's introduction and the chapters through the final
+section of the Book of Legacies. The scope also includes the closing
+colophon on printed page 200. The Persian translator's preface
+(printed 7–32), the back matter, and the facsimiles are outside this scope.
 
 The Persian volume is itself a translation of the Arabic. Translate the
 Persian text as the primary source. Use F. A. Rosen's 1831 English version
