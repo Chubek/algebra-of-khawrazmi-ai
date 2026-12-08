@@ -1,4 +1,4 @@
-% Editorial diagram; no source labels. Drawn for the English edition, PDF 132.
+% Editorial diagram for Persian PDF 135 (printed 132); no source figure.
 \begin{tikzpicture}[manuscript diagram, x=1cm, y=1cm]
 % Each heir's share, shaded from the base by the part paid toward the legacies.
 \path[accent wash] (0,0) rectangle (1.1,.8);
@@ -9,6 +9,8 @@
 \path[area wash] (2.75,1.04) rectangle (6.6,1.6);
 \draw[outline] (0,0) rectangle (6.6,1.6);
 \draw[construction] (1.1,0) -- (1.1,1.6) (2.75,0) -- (2.75,1.6);
+\draw[construction] (0,.8) -- (1.1,.8) (1.1,.533) -- (2.75,.533)
+  (2.75,1.04) -- (6.6,1.04);
 % Paid toward the legacies.
 \node at (.55,.4) {$20$};
 \node at (1.925,.27) {$20$};
@@ -25,5 +27,6 @@
 \node[font=\scriptsize, align=center, below] at (1.925,-.04) {share\\$60$};
 \node[font=\scriptsize, align=center, below] at (4.675,-.04) {share\\$140$};
 \node[font=\scriptsize, align=center, below] at (3.3,-1.0)
-  {shaded: paid toward the two legacies, 131 in all;\\unshaded: retained by each heir};
+  {lower portions: paid toward the two legacies, 131 in all;\\
+   upper portions: retained by each heir};
 \end{tikzpicture}

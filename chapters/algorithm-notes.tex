@@ -1,27 +1,26 @@
-% Editorial appendix; algpseudocode is supplied by the main document.
 \AKHChapter{algorithm-notes}{Procedures in Pseudocode}
 
 \begin{AKHEditorialNote}
-These are modern, source-linked restatements, not translations of a
-pseudocode original. Letters, branching, domains, and explicit tests are
-editorial; the cited prose gives the historical calculations. The citations
-give Persian PDF page followed by printed folio; the links lead to the
-corresponding passages in this translation. A square root means the
-nonnegative root. Check a proposed answer in the original problem: an
-equation may have solutions that violate a problem's conditions.
+These procedures recast al-Khwārizmī's prose calculations in modern
+pseudocode. The notation, branches, and conditions on the inputs and
+outputs are editorial. Each Persian source citation gives the PDF page
+followed by the printed page and links to the corresponding passage in
+this translation. A square root means the nonnegative root. Check any
+answer against the original problem: solving an equation can yield values
+that violate the problem's conditions.
 \end{AKHEditorialNote}
 
 \section*{Restoration, balancing, and the six forms}
 \begin{AKHModern}
 \noindent\textbf{Restoration and balancing.}
 Input: an equality involving squares, roots, and numbers. Output: an
-equivalent equality in a canonical form, when one is obtained.
-\AKHSourceRef{74}, folio 71; \AKHSourceRange{77}{78}, folios 74--75.
+equivalent equality, classified if it fits one of the six forms below.
+\AKHSourceRef{74}, printed p.~71; \AKHSourceRange{77}{78}, printed pp.~74--75.
 \begin{algorithmic}
 \State Add each subtracted quantity to both sides to restore it.
 \State Cancel equal quantities of the same kind from both sides.
-\State If a square coefficient is positive, divide every term by it.
-\State Identify the resulting form; retain the original problem for checking.
+\State If a square term remains, divide every term on both sides by its coefficient.
+\State Identify the form, if it is one of the six below.
 \end{algorithmic}
 For example, \(x^2=40x-4x^2\) becomes \(5x^2=40x\);
 \(2x^2+100=20x+58\) becomes \(x^2+21=10x\).
@@ -29,8 +28,9 @@ These operations preserve the equality; the classification below assumes
 positive coefficients and seeks positive quantities.
 
 \medskip\noindent\textbf{Three two-kind forms.}
-Input: positive \(a,b,c\). Output: the positive root \(x\), and its
-square if desired. \AKHSourceRange{43}{45}, folios 40--42.
+Input: an equation in one of the three forms below, with positive
+coefficients. Output: the positive root \(x\) and its square.
+\AKHSourceRange{43}{45}, printed pp.~40--42.
 \begin{algorithmic}
 \If{\(ax^2=bx\)}
   \State \(x\gets b/a\) \Comment{The zero solution is outside this positive-quantity procedure.}
@@ -44,9 +44,9 @@ square if desired. \AKHSourceRange{43}{45}, folios 40--42.
 
 \medskip\noindent\begin{minipage}{\linewidth}
 \textbf{Three compound forms.}
-Input: positive \(a,b,c\); normalize to a single square. Output:
-positive root or roots, or no positive solution. \AKHSourceRange{46}{50},
-folios 43--47; the two-root note is on \AKHSourceRef{49}, folio 46.
+Input: an equation in one of the three forms below, with \(a,b,c>0\).
+Output: the positive root or roots, if any. \AKHSourceRange{46}{50},
+printed pp.~43--47; the two-root note is on \AKHSourceRef{49}, printed p.~46.
 \begin{algorithmic}
 \State \(p\gets b/a\), \(q\gets c/a\), \(h\gets p/2\)
 \If{\(ax^2+bx=c\)}
@@ -66,8 +66,7 @@ folios 43--47; the two-root note is on \AKHSourceRef{49}, folio 46.
 \end{algorithmic}
 \end{minipage}\par
 For \(x^2+21=10x\), this gives \(3\) and \(7\).
-Both are positive; whether both answer a particular problem must still
-be checked.
+Both roots are positive; check each against the original problem.
 In \AKHFigureRef{roots-wealth-number-two-roots-figure}, the small square
 has area \(5^2-21=4\); its side is the length to subtract from or add to five.
 For \(\tfrac12x^2+5x=28\), normalization gives
@@ -78,20 +77,19 @@ For \(\tfrac12x^2+5x=28\), normalization gives
 \begin{AKHModern}
 \noindent\textbf{Multiply two expressions.}
 Input: two sums or differences of numbers and things; output: their
-collected product. \AKHSourceRange{59}{63}, folios 56--60.
+collected product. \AKHSourceRange{59}{63}, printed pp.~56--60.
 \begin{algorithmic}
 \State Multiply each term of the first expression by each term of the second.
 \State Give like signs an additive product and unlike signs a subtractive product.
 \State Replace thing times thing by a square; collect like kinds.
 \end{algorithmic}
 For instance, \((10-x)(10+x)=100-x^2\); the two middle terms cancel.
-Signed coefficients here are modern bookkeeping for the source's additive
-and subtractive quantities, not a claim that it treats negative numbers as
-independent solutions.
+Signed coefficients represent the source's additive and subtractive
+quantities. When solving equations, al-Khwārizmī seeks positive quantities.
 
 \medskip\noindent\textbf{Operate on numerical roots.}
 Input: \(u,v\geq0\), \(k\geq0\), with \(v>0\) for division.
-Output: a root expression. \AKHSourceRange{64}{68}, folios 61--65.
+Output: a root expression. \AKHSourceRange{64}{68}, printed pp.~61--65.
 \begin{algorithmic}
 \State To multiply a root by \(k\), return \(\sqrt{k^2u}\).
 \State To multiply two roots, return \(\sqrt{uv}\).
@@ -100,17 +98,17 @@ Output: a root expression. \AKHSourceRange{64}{68}, folios 61--65.
 \end{algorithmic}
 For example, \(\frac12\sqrt9=\sqrt{9/4}=\frac32\), and
 \(\sqrt{\frac13}\sqrt{\frac12}=\sqrt{\frac16}\).
-The draft flags an ambiguity in the direction of one subtraction at
-\AKHSourceRange{64}{65}, folios 61--62; this general instruction does not
-silently decide that passage.
+In the subtraction example spanning \AKHSourceRange{64}{65},
+printed pp.~61--62, the wording puts the expressions in one order,
+while the stated result requires the reverse order.
 \end{AKHModern}
 
 \section*{Setting up worked problems}
 \begin{AKHModern}
 \noindent\textbf{Divide a whole into two parts.}
 Input: a whole \(T>0\) and a stated relation between its positive parts.
-Output: candidate parts satisfying that relation. \AKHSourceRange{73}{78},
-folios 70--75.
+Output: parts satisfying that relation. \AKHSourceRange{73}{78},
+printed pp.~70--75.
 \begin{algorithmic}
 \State Set the parts to \(x\) and \(T-x\), with \(0<x<T\).
 \State Translate the stated products, squares, or quotient into an equality.
@@ -125,7 +123,8 @@ For \(x^2=4x(10-x)\), the positive parts are \(8\) and \(2\).
 \textbf{Use a quotient to form an equality.}
 Input: positive quantities \(A,B\), a known quotient \(q\), and their
 stated relation. Output: quantities satisfying the original quotient.
-\AKHSourceRange{75}{76}, folios 72--73; \AKHSourceRange{88}{89}, folios 85--86.
+\AKHSourceRange{75}{76}, printed pp.~72--73; \AKHSourceRange{88}{89},
+printed pp.~85--86.
 \begin{algorithmic}
 \State Set \(A=qB\), keeping the divisor \(B\ne0\).
 \State Substitute the given relation and solve; check the original quotient.
@@ -134,8 +133,8 @@ For \(x/(x+2)=\frac12\), this gives \(x=2\), the other quantity \(4\).
 \end{minipage}\par
 
 \medskip\noindent\textbf{Expand a product of augmented fractions.}
-For the worked example at \AKHSourceRange{76}{77}, folios 73--74, input is
-the product \((x/3+1)(x/4+1)=20\); output is the positive quantity.
+In the example at \AKHSourceRange{76}{77}, printed pp.~73--74, find the
+positive quantity \(x\) such that \((x/3+1)(x/4+1)=20\).
 \begin{algorithmic}
 \State Expand: \(\frac1{12}x^2+\frac7{12}x+1=20\).
 \State Balance and multiply by \(12\): \(x^2+7x=228\).
@@ -148,7 +147,7 @@ the product \((x/3+1)(x/4+1)=20\); output is the positive quantity.
 \noindent\textbf{Proportional transaction.}
 Input: a measure \(m>0\), its price \(p>0\), and either a sum \(s\)
 or quantity \(q\). Output: the missing quantity or sum at the same rate.
-\AKHSourceRange{104}{106}, folios 101--103.
+\AKHSourceRange{104}{106}, printed pp.~101--103.
 \begin{algorithmic}
 \If{the sum \(s\) is given}
   \State \Return \(q=ms/p\)
@@ -156,12 +155,14 @@ or quantity \(q\). Output: the missing quantity or sum at the same rate.
   \State \Return \(s=pq/m\)
 \EndIf
 \end{algorithmic}
-Thus ten for six gives \(20/3\) for four; ten for eight makes four
-cost \(16/5\). The constant rate is a condition of this calculation.
+At ten units for six dirhams, four dirhams buy \(20/3\) units. At ten
+units for eight dirhams, four units cost \(16/5\) dirhams. Each calculation
+assumes a constant rate.
 
 \medskip\noindent\textbf{Areas and solids.}
 Input: the relevant positive measurements; output: area or volume.
-\AKHSourceRange{107}{111}, folios 104--108; \AKHSourceRange{113}{114}, folios 110--111.
+\AKHSourceRange{107}{111}, printed pp.~104--108; \AKHSourceRange{113}{114},
+printed pp.~110--111.
 \begin{algorithmic}
 \State Rectangle: return length times breadth.
 \State Triangle: return base times perpendicular height divided by \(2\).
@@ -174,7 +175,7 @@ Input: the relevant positive measurements; output: area or volume.
 For a whole circle, input the diameter \(D>0\). For a segment, input the
 chord \(c>0\), the arrow \(s>0\) (the distance from the chord's midpoint
 to the arc's midpoint), and the length \(L\) of that arc.
-\AKHSourceRange{108}{110}, folios 105--107; Rosen, PDF 91--93.
+\AKHSourceRange{108}{110}, printed pp.~105--107; Rosen \cite[PDF pp.~91--93]{rosen-1831}.
 \begin{algorithmic}
 \If{measuring the whole circle}
   \State \(C\gets\frac{22}{7}D\)
@@ -189,29 +190,29 @@ to the arc's midpoint), and the length \(L\) of that arc.
       S+T & s>c/2 \quad\text{(major arc)}.
     \end{cases}\)
 \end{algorithmic}
-The circle constants are approximations, not exact values of \(\pi\).
-The source also gives \(\sqrt{10}\) and \(62832/20000\) as alternative
-circumference-to-diameter approximations. The segment calculation assumes
-that chord, arrow, and arc describe the same circle.
+The source gives \(\sqrt{10}\) and \(62832/20000\) as alternatives to
+\(22/7\) for approximating \(\pi\). The segment calculation assumes that
+the chord, arrow, and arc length describe the same segment.
 
 \medskip\noindent\textbf{Height from three sides.}
-Input: base \(b>0\), adjacent sides \(u,v\), with an interior
-perpendicular. Output: height and area. \AKHSourceRange{117}{119},
-folios 114--116.
+Input: base \(b>0\) and adjacent sides \(u,v\) of a triangle whose
+altitude meets the interior of the base. Output: height and area.
+\AKHSourceRange{117}{119}, printed pp.~114--116.
 \begin{algorithmic}
 \State Let \(t\) be the base distance from the foot to the end next to \(u\).
 \State Equate \(u^2-t^2=v^2-(b-t)^2\).
 \State Solve \(t=(u^2-v^2+b^2)/(2b)\).
 \State \Return height \(\sqrt{u^2-t^2}\) and area \(b\sqrt{u^2-t^2}/2\).
 \end{algorithmic}
-For sides \(13,14,15\) with base \(14\), \(t=5\), height \(12\),
-area \(84\); see \AKHFigureRef{mensuration-2-116-fig-1}. The formula is
-an editorial generalization of that example.
+In \AKHFigureRef{mensuration-2-116-fig-1}, take \(b=14\), \(u=13\), and
+\(v=15\). The foot lies \(5\) units from the end next to the side of
+length \(13\); the height is \(12\) and the area is \(84\). The formula
+generalizes this worked example.
 
 \medskip\noindent\textbf{Complete a truncated square pyramid.}
 Input: base side \(b\), top side \(t\), and height \(h\), with
 \(0<t<b\) and \(h>0\). The two square faces are parallel and the
-sides extend to a common apex. \AKHSourceRange{120}{121}, folios 117--118.
+sides extend to a common apex. \AKHSourceRange{120}{121}, printed pp.~117--118.
 \begin{algorithmic}
 \State Find the whole pyramid's height \(H\gets hb/(b-t)\).
 \State Remove the smaller pyramid above the top face.
@@ -224,7 +225,7 @@ subtracting their volumes gives \(320/3-40/3=280/3\).
 \medskip\noindent\textbf{Fit a square into an isosceles triangle.}
 Input: equal sides \(a\) and base \(b\), with \(0<b<2a\).
 The square rests on the base, and its upper corners touch the equal sides.
-\AKHSourceRange{122}{123}, folios 119--120.
+\AKHSourceRange{122}{123}, printed pp.~119--120.
 \begin{algorithmic}
 \State Find the triangle height \(h\gets\sqrt{a^2-(b/2)^2}\).
 \State Let \(x\) be the square's side; set aside its area \(x^2\).
@@ -242,22 +243,22 @@ the altitude is \(8\), and the square's side is \(24/5\).
 \noindent\textbf{A fractional legacy before division.}
 Input: heirs' aggregate shares \(H>0\) and a legacy fraction
 \(0\leq f<1\). Output: total estate and legacy in the same units.
-\AKHSourceRange{130}{132}, folios 127--129.
+\AKHSourceRange{130}{132}, printed pp.~127--129.
 \begin{algorithmic}
 \State \(E\gets H/(1-f)\)
 \State \Return estate \(E\), legacy \(fE\), and heirs' total \(H\).
 \end{algorithmic}
 For \(H=20\) and \(f=\frac18+\frac17=\frac{15}{56}\),
 \(E=1120/41\). Scaling by \(41\) gives estate \(1120\), legacy
-\(300\), and heirs' total \(820\). This is arithmetic on the stated
-shares, not a general rule for determining legal entitlements.
+\(300\), and heirs' total \(820\). The calculation takes the heirs'
+entitlements as given.
 
 \medskip\noindent\textbf{An indebted heir in the stated cases.}
 Input: property in kind \(A>0\), debt owed \(B>0\), \(n\geq2\) equal heirs,
 a legacy \(fE+d\) with \(0\leq f<1\) and a fixed addition or deduction \(d\),
 and the particular assumption that the recovered debt equals one heir's
 share \(x\). Output: \(x\), estate \(E\), and legacy.
-\AKHSourceRange{126}{129}, folios 123--126.
+\AKHSourceRange{126}{129}, printed pp.~123--126.
 \begin{algorithmic}
 \State Set \(E=A+x\) and \(nx=(1-f)E-d\).
 \State Solve \(x=((1-f)A-d)/(n-1+f)\).
@@ -270,15 +271,16 @@ In the two examples with \(A=B=10\) and \(f=\frac15\), the fixed dirham
 changes sign. With two sons and one dirham added, each son's share is
 \(35/6\) and the legacy is \(25/6\). With three sons and one dirham
 deducted, each share is \(45/11\) and the legacy is \(20/11\)
-(Rosen, PDF 107--108).
-The assumption about recovery is specific to these examples and must not
-be applied automatically to every indebted heir.
+(Rosen \cite[PDF pp.~107--108]{rosen-1831}).
+The result depends on the assumption that the recovered debt equals one
+heir's share.
 
 \medskip\noindent\textbf{A share plus a fraction of a remainder.}
-Input: estate \(E\), four equal sons, first legacy one son's share \(x\),
-and second legacy one quarter of the third remaining after that share.
+Input: estate \(E>0\), four sons inheriting equal shares, a first legacy
+of one son's share \(x\), and a second legacy of one quarter of what
+remains of the estate's third after subtracting that share.
 Output: both legacies and each son's share.
-\AKHSourceRange{147}{148}, folios 144--145.
+\AKHSourceRange{147}{148}, printed pp.~144--145.
 \begin{algorithmic}
 \State Set \(L_1=x\), \(L_2=\frac14(E/3-x)\).
 \State Solve \(E-L_1-L_2=4x\), giving \(x=11E/57\).
@@ -286,13 +288,15 @@ Output: both legacies and each son's share.
 \end{algorithmic}
 For \(E=57\), the legacies are \(11\) and \(2\), and each son
 receives \(11\). With an additional fixed dirham \(d\) in the combined
-legacy, the related example at \AKHSourceRange{160}{161}, folios 157--158, gives
-\(x=(11E-12d)/57\); admissibility of all remainders must be checked.
-The draft marks a conflicting numerical reading in that example and does
-not use it here.
+legacy, as in the related example at \AKHSourceRange{160}{161},
+printed pp.~157--158, the equation gives \(x=(11E-12d)/57\). Check that
+the shares and remainders are admissible. In that example the Persian
+edition prints a quotient of two and one nineteenth, but the stated
+division gives two and two nineteenths. That is the share in the next
+sentence and the quotient in Rosen \cite[PDF p.~137]{rosen-1831}.
 
-\medskip\noindent\textbf{Different consents to legacies.}
-In the specific case at \AKHSourceRange{133}{135}, folios 130--132, the
+\medskip\noindent\textbf{When heirs consent to different amounts.}
+In the case at \AKHSourceRange{133}{135}, printed pp.~130--132, the
 husband, mother, and son have preliminary shares \(3/12,2/12,7/12\);
 their respective contributions are \(1/3,1/2,13/20\) of those shares.
 \begin{algorithmic}
@@ -304,6 +308,6 @@ their respective contributions are \(1/3,1/2,13/20\) of those shares.
 The ratio comes from the two stated bequests \(\frac25\) and
 \(\frac14\). The source then makes the division in whole parts by taking
 an estate of \(3120\): the legatees receive \(1048\) and \(655\)
-(Rosen, PDF 112--113). The consent and allocation assumptions belong to this
-example and are not a general legal algorithm.
+(Rosen \cite[PDF pp.~112--113]{rosen-1831}). The calculation uses the
+terms of consent and allocation given in this example.
 \end{AKHModern}
