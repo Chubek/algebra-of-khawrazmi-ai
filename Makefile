@@ -15,6 +15,7 @@ check: pdf
 	@awk '/^INPUT .*support\/akh-.*\.sty$$/ && !seen[$$0]++{n++} END{if(n!=60)exit 1}' build/akh-smoke.fls
 	@! grep -Eq 'LaTeX Warning: (There were undefined|Hyper reference .* undefined|Reference .* undefined|Citation .* undefined|Label .* multiply defined)|Missing character:' build/akh-smoke.log
 	sh tests/check-source-pages.sh
+	sh tests/check-chapter-seams.sh
 	sh tests/check-support-regressions.sh
 
 check-persian:
