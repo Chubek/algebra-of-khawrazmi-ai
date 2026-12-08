@@ -1,0 +1,16 @@
+% Editorial diagram for Persian PDF 73 (printed 70); copies no source figure.
+\begin{tikzpicture}[manuscript diagram]
+% The six cases named by the six problems of the chapter.
+\foreach \case/\row/\name in {%
+  1/0/{squares equal to roots},%
+  2/-1.15/{squares equal to a number},%
+  3/-2.30/{roots equal to a number},%
+  4/-3.45/{squares and roots equal to a number},%
+  5/-4.60/{squares and a number equal to roots},%
+  6/-5.75/{roots and a number equal to squares}} {
+  \node[draw=AKHInk, construction, fill=AKHPale,
+        minimum width=6.2cm, minimum height=0.95cm,
+        align=center, font=\footnotesize] at (0,\row)
+        {Problem \case: \name};
+}
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+pdf_page	region	reading	decision	status
+92	problem 15 solution	half a sixth multiplied by a third	Preserve Persian wording; it conflicts with its footnote and Rosen 1831 p. 54, which give one twelfth; verify against Arabic	needs-source-check
+96	problem 24 statement and footnote	Persian statement says a man and another; footnote explicitly rejects a two-to-one ratio between shares; Rosen Arabic printed 42 (PDF 311) has a man and part of a man, and its calculation gives the one man's share as two things	Corrected the mistranslated footnote and recorded Arabic wording and the difference from the Persian calculation; exact relation in the Arabic statement still needs review	needs-source-check
+94-96	problems 20-24 and footnotes	Persian scans compared with Rosen English PDF 78-79 and 80, and Arabic printed 40-42 (PDF 313-311); English printed 58-59 absent between PDF 79 and 80	Checked available witnesses and prose; independent review still needed, particularly problem 24 and rendered equations	needs-review
+95	problem 23 footnote roots	Persian footnote prints x=12 and x=11, with no minus sign before 11	Recorded printed values and explained that the equation instead gives 12 and -11	needs-review
+94	problem 21 footnote roots	Footnote lists 9 and 9/4; rhetorical calculation calls the remainder a root	Noted that the latter value gives a negative remainder and so does not satisfy the positive-root interpretation	needs-review
+97	problem 25 footnote second root	ambiguous small fraction	Verify printed fraction; equation gives 24/25	needs-source-check
+97-99	problems 24-27 and footnotes	provisional scan reading	Rosen pp. 60-61 (PDF 80-81) witness problem 25; compare full transcription and arithmetic	needs-source-check
+100	problem 28 general procedure	division and multiplication of numbers of men	Provisional literal reading; verify referents and compare Rosen	needs-source-check
+102-103	problems 31-34	Persian scan transcription	Rosen pp. 66-67 (PDF 86-87) is corresponding witness; compare complete prose and footnotes	needs-source-check

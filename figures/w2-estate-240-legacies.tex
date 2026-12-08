@@ -1,0 +1,29 @@
+% Editorial diagram; no source labels. Drawn for the English edition, PDF 132.
+\begin{tikzpicture}[manuscript diagram, x=1cm, y=1cm]
+% Each heir's share, shaded from the base by the part paid toward the legacies.
+\path[accent wash] (0,0) rectangle (1.1,.8);
+\path[accent wash] (1.1,0) rectangle (2.75,.533);
+\path[accent wash] (2.75,0) rectangle (6.6,1.04);
+\path[area wash] (0,.8) rectangle (1.1,1.6);
+\path[area wash] (1.1,.533) rectangle (2.75,1.6);
+\path[area wash] (2.75,1.04) rectangle (6.6,1.6);
+\draw[outline] (0,0) rectangle (6.6,1.6);
+\draw[construction] (1.1,0) -- (1.1,1.6) (2.75,0) -- (2.75,1.6);
+% Paid toward the legacies.
+\node at (.55,.4) {$20$};
+\node at (1.925,.27) {$20$};
+\node at (4.675,.52) {$91$};
+% Retained by each heir.
+\node at (.55,1.2) {$20$};
+\node at (1.925,1.07) {$40$};
+\node at (4.675,1.32) {$49$};
+\node[area name, above] at (.55,1.6) {mother};
+\node[area name, above] at (1.925,1.6) {husband};
+\node[area name, above] at (4.675,1.6) {son};
+% Size of each prescribed share.
+\node[font=\scriptsize, align=center, below] at (.55,-.04) {share\\$40$};
+\node[font=\scriptsize, align=center, below] at (1.925,-.04) {share\\$60$};
+\node[font=\scriptsize, align=center, below] at (4.675,-.04) {share\\$140$};
+\node[font=\scriptsize, align=center, below] at (3.3,-1.0)
+  {shaded: paid toward the two legacies, 131 in all;\\unshaded: retained by each heir};
+\end{tikzpicture}

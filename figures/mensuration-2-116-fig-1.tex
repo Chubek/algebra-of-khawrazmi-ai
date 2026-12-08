@@ -1,0 +1,9 @@
+% Persian PDF 119.
+\begin{tikzpicture}[manuscript diagram, x=.49cm, y=.49cm]
+\coordinate (foot) at ({5},0);
+\coordinate (apex) at ({5},{12});
+\path[area wash] (0,0) -- (foot) -- (apex) -- cycle;
+\draw[outline] (0,0) -- node[midway,sloped,above] {$13$} (apex)
+  -- node[midway,sloped,above] {$15$} (14,0) -- node[below] {$14$} cycle;
+\draw[measured] (foot) -- node[pos=.42,right] {$12$} (apex);
+\end{tikzpicture}

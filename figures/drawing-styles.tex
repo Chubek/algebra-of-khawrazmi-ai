@@ -1,0 +1,15 @@
+% The heavy outline bounds the figure; fine rules are construction lines.
+% Light washes distinguish pieces without obscuring their edges in print.
+\tikzset{
+  manuscript diagram/.style={
+    draw=AKHInk, text=AKHInk, line join=round, line cap=round,
+    every node/.style={font=\small, inner sep=2pt}
+  },
+  outline/.style={line width=.85pt},
+  construction/.style={line width=.45pt},
+  measured/.style={draw=AKHAccent, line width=1.1pt},
+  area wash/.style={fill=AKHPale, draw=none},
+  accent wash/.style={fill=AKHAccent!15, draw=none},
+  point mark/.style={fill=AKHInk, draw=none},
+  area name/.style={font=\small\itshape}
+}

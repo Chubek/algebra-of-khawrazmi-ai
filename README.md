@@ -7,7 +7,9 @@ No source scan, volume-length OCR, or completed translation is bundled.
 
 Install a TeX Live distribution with LuaLaTeX, latexmk, and the LaTeX
 recommended packages (including geometry, booktabs, fancyhdr, microtype,
-hyperref, Babel and fontspec). GNU Make or a compatible make is required.
+hyperref, Babel and fontspec). The manuscript also uses TikZ (PGF) for
+redrawn diagrams and `algpseudocode` (algorithmicx) for the procedures appendix.
+GNU Make or a compatible make is required.
 For optional Persian quotations also install Amiri or Noto Naskh Arabic.
 
 Run from the root of this directory:

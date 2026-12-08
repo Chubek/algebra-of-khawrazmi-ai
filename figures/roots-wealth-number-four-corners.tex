@@ -1,0 +1,20 @@
+% Persian PDF 52.
+\begin{tikzpicture}[manuscript diagram, x=.72cm, y=.72cm]
+% A square of side three with a strip of width 5/2 on every side.
+\path[area wash] (2.5,2.5) rectangle (5.5,5.5);
+\foreach \x in {0,5.5} {
+  \foreach \y in {0,5.5} {
+    \path[accent wash] (\x,\y) rectangle ++(2.5,2.5);
+    \path (\x,\y) ++(1.25,1.25) node {$6\frac14$};
+  }
+}
+\foreach \cut in {2.5,5.5} {
+  \draw[construction] (\cut,0) -- (\cut,8) (0,\cut) -- (8,\cut);
+}
+\draw[outline] (0,0) rectangle (8,8);
+\node[above left] at (0,8) {$D$}; \node[below right] at (8,0) {$H$};
+\node[below left] at (5.5,5.5) {$A$}; \node[above right] at (2.5,2.5) {$B$};
+\node[area name] at (4,4) {square};
+\node at (1.25,4) {$J$}; \node at (6.75,4) {$K$};
+\node at (4,6.75) {\d{H}}; \node at (4,1.25) {\d{T}};
+\end{tikzpicture}

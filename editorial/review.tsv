@@ -1,1 +1,97 @@
 pdf_page	region	reading	decision	status
+42	root definition	Persian scan: a number multiplied by a number or a fraction of a number; Rosen English PDF 28: a quantity multiplied by itself, consisting of units, ascending numbers or descending fractions	Retained the Persian wording and noted Rosen's different definition; the intended sense of the Persian remains uncertain	needs-review
+44--45	chapter boundary	The Persian sentence continues after the page break with the square of twenty being four hundred	Reworded the end of ch01 to join the existing opening of ch02 without a duplicated verb; ch02 was not edited	needs-review
+50	translator's footnote, second line	sign following 2.5	Equality sign appears merged; flagged rather than reconstructed; compare a better scan	needs-source-check
+52	figure	four-corner completion	Four corner areas of six and a quarter complete the square; compared Persian PDF 51–53 and Rosen PDF 36–38.	resolved
+53	figure	two-strip completion	One corner of area 25. Rosen PDF 38 labels A, but the Persian figure does not show it; retained omission.	resolved
+53	roots-wealth-number-two-strips	Prose names square AB; the complete Persian page shows no legible A in the diagram	Do not supply an A in the redraw	checked
+54	first paragraph	rectangle HB is attached to AD	Persian names HB as the added parallelogram; Rosen PDF 38–39 concurs. Corrected the referent; JH is the combined length.	resolved
+55	second paragraph	add three to half the roots	Persian appears to print three although five plus two is seven; Rosen PDF 40 reads two; retain discrepancy	needs-source-check
+55	diagram and text	point Z	Body text appears to use dotted Z; diagram label resembles undotted R; check source	needs-source-check
+55	figure	two-root construction	Compared Persian PDF 54–56 and Rosen PDF 39–40. Edges and the two sets of four side labels agree with Persian; disputed crossing remains Z?.	open
+55	roots-wealth-number-two-roots-figure, inner intersection	Scan label resembles undotted ر rather than ز named by the prose	Shown as Z? at its locus; the manuscript reading remains uncertain	open
+56	figure	three-root construction	Compared Persian PDF 56 and Rosen PDF 41–42: the inset square is on half HJ; its Persian label is an area, two and a quarter.	resolved
+63	lower paragraph	general rule on additive and subtractive multiplication	Preserve tentative literal wording; compare Persian and Arabic and check the example	open
+64	translator footnote 4	marginal reading of result	Precise wording needs checking	needs-source-check
+64--65	subtraction example	direction of subtraction	Persian wording appears opposite to printed result and translator formula; retain and flag	needs-source-check
+67	footnote 2 numerical example	Intermediate fraction appears as nine thirds beneath the radical, in conflict with nine divided by four and the stated result	Retain uncertainty; compare scan and another copy of the Persian edition	needs-source-check
+67	first two examples	Persian appears to say the root comes close to one; Rosen printed p. 29 says the desired number or gives two divided by three	Retain Persian wording provisionally and flag witness divergence	needs-source-check
+69	middle paragraph	Relative clause describing twenty less the root of two hundred has a problematic antecedent in the Persian	Retain the wording and flag the referent; Rosen printed p. 32 identifies the quantity as Hāʾ--Dāl	needs-source-check
+70–71	two figures	addition and subtraction of the remainders	Persian PDF 69–71 and Rosen PDF 53–55 distinguish the interior point Z in the first figure from the extension to Z in the second. Captions identify the resulting segments DZ and DḤ.	resolved
+71	first paragraph and translator footnote	Geometric subtraction proof and segment calculation; Persian translator calls the Arabic text somewhat confused	Retain the Persian sequence and note; check all segments against scan and Rosen printed p. 33	needs-source-check
+72	entire page	Verbal proof uses three species and cancels positive and negative squares	Compare prose and signs against Persian scan and Rosen printed p. 34 (English PDF 56)	needs-review
+73	first problem and marginal note	Persian marginal note describes two choices for the unknown	Compare note and problem statement against scan and Rosen printed p. 35 (English PDF 57)	needs-review
+74–75	second problem and footnote	The alternatives are two and seven ninths times one square or six and one quarter times the other; Persian note prints both equations	Verify source-page boundary, fractional multipliers and note; Rosen printed pp. 36–37 (English PDF 58–59)	needs-review
+76	fourth problem translator note	Persian distinguishes quantity from square and includes both positive and negative algebraic roots	Compare note and equation against scan; Rosen printed p. 38 (English PDF 60)	needs-review
+77	fourth and fifth problems	Persian supplies modern equation for fifth problem	Verify calculations and all note symbols against scan and Rosen printed p. 39 (English PDF 61)	needs-review
+78	fifth problem marginal note	Marginal note gives addition as alternative to subtraction of the square root	Compare note wording with scan; Rosen printed p. 40 (English PDF 62)	needs-review
+79	sixth problem and note	Persian note supplies both roots 24 and negative 12	Verify modern equation and signs against scan; Rosen printed pp. 40–41 (English PDF 62–63)	needs-review
+87	footnote example	value assigned to A appears to be 2	Marked unclear; the following equation uses 4 for the wheat quantity.	needs-source-check
+92	problem 15 solution	half a sixth multiplied by a third	Preserve Persian wording; it conflicts with its footnote and Rosen 1831 p. 54, which give one twelfth; verify against Arabic	needs-source-check
+94-96	problems 20-24 and footnotes	Persian scans compared with Rosen English PDF 78-79 and 80, and Arabic printed 40-42 (PDF 313-311); English printed 58-59 absent between PDF 79 and 80	Checked available witnesses and prose; independent review still needed, particularly problem 24 and rendered equations	needs-review
+94	problem 21 footnote roots	Footnote lists 9 and 9/4; rhetorical calculation calls the remainder a root	Noted that the latter value gives a negative remainder and so does not satisfy the positive-root interpretation	needs-review
+95	problem 23 footnote roots	Persian footnote prints x=12 and x=11, with no minus sign before 11	Recorded printed values and explained that the equation instead gives 12 and -11	needs-review
+96	problem 24 statement and footnote	Persian statement says a man and another; footnote explicitly rejects a two-to-one ratio between shares; Rosen Arabic printed 42 (PDF 311) has a man and part of a man, and its calculation gives the one man's share as two things	Corrected the mistranslated footnote and recorded Arabic wording and the difference from the Persian calculation; exact relation in the Arabic statement still needs review	needs-source-check
+97	problem 25 footnote second root	ambiguous small fraction	Verify printed fraction; equation gives 24/25	needs-source-check
+97-99	problems 24-27 and footnotes	provisional scan reading	Rosen pp. 60-61 (PDF 80-81) witness problem 25; compare full transcription and arithmetic	needs-source-check
+100	problem 28 general procedure	division and multiplication of numbers of men	Provisional literal reading; verify referents and compare Rosen	needs-source-check
+102-103	problems 31-34	Persian scan transcription	Rosen pp. 66-67 (PDF 86-87) is corresponding witness; compare complete prose and footnotes	needs-source-check
+104–105	bottom footnote	Arabic verse and Persian explanation	Verse transcribed from 300 dpi crop; PDF 105 continues the note with Persian explanation, not further Arabic verse; independent reading review requested	open
+108	footnote 1 quotation	word after “apart from”	Ink faded in 300 dpi crop; marked unclear rather than supplied	open
+108	footnote 2	people of India versus geometers	Persian translator credits Adel Anbouba with India reading; Rosen PDF 91 has geometers; retain Persian reading and translated note	open
+108–110	circle and segment procedures	diameter for a whole circle; chord, arrow and arc for a segment	Compared Persian PDF 108–110 with Rosen PDF 91–93. Appendix now distinguishes the two inputs and identifies sector and triangle before subtraction or addition.	resolved
+111	proof labels through PDF 112	lettered construction	Compared Persian PDF 111–112 and Rosen PDF 94–95. Ṭ and Ḥ are opposite midpoints; ṬH is the shared hypotenuse. Aligned prose and redraw with the other diagrams.	resolved
+112	figure	square divided into eight triangles	Opposite midpoints quarter the square; adjacent midpoints bisect each quarter. Caption now distinguishes the two constructions.	resolved
+113	square figure	side five and diagonal root fifty	Compared Persian PDF 113 and Rosen PDF 96. Retained the Persian radical on the diagonal rather than the area shown in Rosen.	resolved
+114–115	rectangle, rhombus, rhomboid	labeled areas, diagonals and perpendiculars	Persian and Rosen PDF 96–97 compared. Persian marks 3 on the rhombus half-diagonal; Rosen marks 6. The rhomboid's 13 is the rectangular part of its base.	resolved
+116–117	right and equilateral triangles	sides and height	Compared Rosen PDF 98–100. Ten is the hypotenuse of the first triangle; the Persian figure labels the height of the second with the root of 75.	resolved
+117	figure	equilateral triangle labels	Scan crop requires independent edge and label review	open
+118–119	two figures	acute and obtuse triangles	Compared Rosen PDF 100–102. Persian places 13 at left and 15 at right in the first, 5 at left and 6 at right in the second. Both witnesses say the perpendicular forms two right angles.	resolved
+119	two figures	acute and obtuse triangles	Scan crops require independent label review	open
+120	circle figure	diameter and circumference labels	Compared Rosen PDF 102–103. Persian circumference is 22; the line is labeled diameter, with seven supplied only by the prose.	resolved
+120	mensuration-2-117-fig-1, centre of diameter	The mark is ق; the surrounding prose identifies the marked line as the diameter	Translate as Diameter; give the value seven only in the caption, as a reading from the prose	checked
+121	solid figure	frustum dimensions	Compared Rosen PDF 103–104. Persian depicts the axial section with top 2, base 4 and height 10; retained that view.	resolved
+122–123	triangle figure	sides ten and base halves six	Compared Rosen PDF 104–105. Preserved Persian dashed altitude and half-base labels rather than Rosen's additional lengths.	resolved
+123	triangle figure	sides ten and base halves six	Scan crop requires independent label review	open
+126	footnote equation	fraction appears as 2/3 before (10+x)	Retain uncertainty: printed 2/3 conflicts with x=5; Rosen p. 86 gives 1/3.	needs-source-check
+127–129	appendix, indebted heir	one fifth plus one dirham for two sons; one fifth less one dirham for three	Persian PDF 127–129 and Rosen PDF 107–108 support the opposite signs. Recovery equals one son's share in each example; checked the resulting legacies of 25/6 and 20/11.	resolved
+130	problem statement	Persian has one brother and two sisters	Rosen printed p. 89 (PDF 109) has two brothers and two sisters; Persian reading and its footnote retained.	needs-source-check
+134–135	son's preliminary share and whole-parts division	seven twentieths of his share; whole estate 3120	Compared Persian PDF 133–135 and Rosen PDF 111–113. Clarified difference between dividing the son's share into twenty parts and dividing the estate; 131 is apportioned in the ratio 8:5.	resolved
+136-142	all pages	Persian scan and Rosen PDF 114-119 compared	Independent review required for paragraph coverage, formulas, notes, table and rendered output; neither PDF has embedded OCR.	pending
+137	translator note table	Distribution and fractions	Transcribed from Persian; compare scan and Rosen PDF 114 note, especially final denominator and table rendering.	pending
+138	final sentence	Persian 219320; Rosen printed 95, PDF 115, 964080	Retained Persian number and identified Rosen variant.	pending
+141	main text, lower middle	One-ninth after subtraction	Persian appears to print one-ninth; Rosen printed 99, PDF 119 has two-ninths, consistent with next sum. Marked unclear; inspect close-up.	pending
+143	opening problem	Persian: two daughters; Rosen English PDF 119: one daughter	Retain Persian reading and flag discrepancy for comparison with Arabic and heirs' shares	needs-source-check
+145-146	continuation	Persian PDF 145 ends within the written number 327	Joined across the page boundary; compared Rosen English PDF 121-122	needs-render-review
+145-146	whole pages	No embedded OCR text in either PDF	Transcribed from Persian scans and compared with Rosen English PDF 121-123; independent scan review required	needs-source-check
+147-149	whole pages	Persian PDF 147-149; Rosen English PDF 124-126	Translated prose and Persian translator's two mathematical notes; no embedded OCR; verify transcription against scans	needs-source-check
+148	completion factor	Persian states add one eleventh of four and three quarters; Rosen PDF 124 says one fourth	Follow Persian, consistent with the stated result; record witness disagreement	needs-source-check
+150-152	whole pages	Persian PDF 150-152; Rosen English PDF 126-129	Translated prose and Persian notes; no embedded OCR; verify scans independently	needs-source-check
+152	footnote, last line	Persian appears to give legacies 82 and 108; formula gives 82 and 99, as does Rosen English PDF 128	Retain apparent Persian reading and flag for close review	needs-source-check
+153-154	whole pages	Persian PDF 153-154; Rosen English PDF 129-132	Translated prose and Persian note; no embedded OCR; verify scans independently	needs-source-check
+155-157	whole pages	Persian PDF 155-157; Rosen English PDF 131-134	Translated prose and Persian notes; no embedded OCR; verify scans independently	needs-source-check
+158-159	whole pages	Persian PDF 158-159; Rosen English PDF 134-136	Translated prose and Persian note; no embedded OCR; verify scans independently	needs-source-check
+159	upper calculation	Persian appears to say one sixth of one seventh, then one sixth of one eighth; Rosen PDF 135-136 has one eighth of one sixth	Retain apparent reading and flag for close review	needs-source-check
+160	opening bequest and footnote	one recipient; a son's share, a quarter of the remainder of the third, and an additional dirham	Persian PDF 160–161 and Rosen PDF 137 distinguish three additions. Clarified scope of the dirham and removed a redundant paraphrase presented as a quotation of the displayed formula.	resolved
+161	division clause	two and one nineteenth of a dirham	Preserve Persian printed quotient; Rosen printed p. 117 (PDF 137) has two and two nineteenth as do arithmetic and next Persian clause	open
+161	end of first problem	eleven parts of the estate	Retain Persian wording; Rosen printed p. 118 (PDF 138) similarly has eleven of the capital; intended meaning unclear	open
+162	first paragraph	subtract from the remainder a third of the third minus a third of a share	Persian scan and Rosen printed p. 118 (PDF 138) both support subtracting that entire expression; corrected draft punctuation and attribution	needs-review
+163	middle of first problem	third of the third	Rosen printed p. 119 (PDF 139) footnote observes omission of less one third of a share; Persian similarly lacks it in this later calculation	open
+164	first problem calculation	five sixths of the third less two thirds of a dirham and five sixths of a share	Compare Rosen printed p. 121 (PDF 141) and Persian arithmetic; reviewer check prose and edition footnote	needs-review
+165	second problem second legacy	one fifth of what remains of a quarter	Preserve Persian printed quarter; Rosen printed p. 122 (PDF 142) also has quarter; Persian footnote has third	open
+165	footnote formulas	four legacies and resulting share	Transcribed from Persian scan; check all fractions against enlarged scan and rendered equations	needs-review
+166	bequest from quarter	three and four fifths of a share	Persian appears to print plus; Rosen printed p. 123 (PDF 143) gives three dirhams less four fifths of a share; subsequent calculation uses latter	open
+166	daughter's result	one share and 143/172 of a share	Persian appears to use share as unit; Rosen printed p. 123 (PDF 143) gives dirhams	open
+168	bequest from quarter	1204	Rosen printed p. 125 (PDF 145) explains this is first and second legacies combined	checked-witness
+171	footnote formulas	modern calculation of two supplements	Transcribed from Persian edition; verify fractions and rendered layout	needs-review
+174	last problem statement	one seventh	Persian statement prints one seventh; Rosen printed p. 131 (PDF 151) and both calculations use two sevenths	open
+175	final numerical solution	1932 prescribed shares	Persian describes this as the number of prescribed shares; Rosen printed pp. 132–133 (PDF 152–153) identifies it as entire estate	open
+176	chapter opening and marginal number	Computation of Returns; Marriage in Illness	Persian contents PDF 9 gives chapter 9, folios 173–176; Rosen p. 133 (PDF 153) opens the section beneath the previous solution. Opening folio inferred from contents and adjacent folio.	checked-witness
+176	opening marriage settlement	he has a hundred dirhams	Persian describes his holdings; Rosen pp. 133–134 explicitly makes the hundred a marriage settlement. Preserve Persian wording and distinguish customary dower from gift.	checked-witness
+177	first and second calculations	gift to the wife	Persian uses “wife's bequest” for the quantity called a thing; distinguish the husband's gift to her from the third she herself bequeaths, following Rosen pp. 134–136.	checked-witness
+179	third problem; conversion to halves	190 half-dirhams equal eleven things	Preserve unit in Persian; preceding words give eleven half-things. Rosen p. 138 (PDF 158) gives eleven halves and the same final quotient.	open
+179	fourth problem; wife's bequest	six and two thirds dirhams and one thing	Persian prints one thing; Rosen p. 139 (PDF 159) gives one third of a thing, consistent with one third of twenty dirhams and a thing. Retain Persian reading and flag.	open
+179	fourth problem; husband's net estate	116 and two thirds less one and two thirds things	Persian gives the net amount without expressly deducting the husband's second gift. Rosen p. 139 (PDF 159) distinguishes the amounts before and after paying one thing to his other legatee; credit in note.	checked-witness
+179	last line	twenty dirhams and ten seventeenths	Matches Rosen p. 140 (PDF 160), immediately above Emancipation in Illness; Persian chapter 10 begins on PDF 180.	checked-witness
+67--68	division of roots	the object of "divide by four" sentence continues over the page break	the sentence is ungrammatical as printed; the object of the division is not stated, and dividing the doubled root by four (6/4) differs from dividing its product by four (36/4). Marked in the text without emending the wording.	needs-source-check
+149	middle calculation, legacy after the excepted fifth	leaving a legacy of seven and six of the third	Retain printed wording and mark it unclear in the chapter; the addition that follows gives thirty-two, which requires a legacy of six, while the Persian note gives the legacy as seven parts.	needs-source-check

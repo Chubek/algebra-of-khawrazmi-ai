@@ -1,0 +1,20 @@
+% Editorial diagram; no source labels. Drawn for the English edition, PDF 126.
+\begin{tikzpicture}[manuscript diagram, x=1cm, y=1cm]
+% Three equal parts of the estate at division.
+\path[accent wash] (0,0) rectangle (2.2,1.1);
+\path[area wash] (2.2,0) rectangle (4.4,1.1);
+\path[area wash] (4.4,0) rectangle (6.6,1.1);
+\draw[outline] (0,0) rectangle (6.6,1.1);
+\draw[construction] (2.2,0) -- (2.2,1.1) (4.4,0) -- (4.4,1.1);
+\node[area name, above] at (1.1,1.1) {legatee};
+\node[area name, above] at (3.3,1.1) {son};
+\node[area name, above] at (5.5,1.1) {son};
+\node at (1.1,.55) {$5$};
+\node at (3.3,.55) {$5$};
+\node at (5.5,.55) {$5$};
+% The whole estate, composed of the property in kind and the recovered debt.
+\draw[measured] (0,-.25) -- (0,-.05) (6.6,-.25) -- (6.6,-.05);
+\draw[measured] (0,-.15) -- (6.6,-.15);
+\node[font=\footnotesize, align=center, below] at (3.3,-.3)
+  {estate: ten dirhams of property in kind\\and five dirhams obtained from the debt of ten};
+\end{tikzpicture}

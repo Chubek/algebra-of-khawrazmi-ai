@@ -1,0 +1,4 @@
+pdf_page	region	reading	decision	status
+63	lower paragraph	general rule on additive and subtractive multiplication	Preserve tentative literal wording; compare Persian and Arabic and check the example	open
+64	translator footnote 4	marginal reading of result	Precise wording needs checking	needs-source-check
+64--65	subtraction example	direction of subtraction	Persian wording appears opposite to printed result and translator formula; retain and flag	needs-source-check

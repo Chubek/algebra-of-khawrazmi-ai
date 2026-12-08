@@ -1,0 +1,8 @@
+% Persian PDF 113.
+\begin{tikzpicture}[manuscript diagram, x=.90cm, y=.90cm]
+\path[area wash] (0,0) -- (5,5) -- (5,0) -- cycle;
+\draw[outline] (0,0) rectangle (5,5);
+\draw[measured] (0,0) -- node[midway,sloped,below] {$\sqrt{50}$} (5,5);
+\foreach \x/\y/\side in {2.5/5/above,2.5/0/below,0/2.5/left,5/2.5/right}
+  \node[\side] at (\x,\y) {$5$};
+\end{tikzpicture}

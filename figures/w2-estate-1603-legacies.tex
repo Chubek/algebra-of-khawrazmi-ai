@@ -1,0 +1,25 @@
+% Editorial diagram; no source labels. Drawn for the English edition, PDF 151.
+\begin{tikzpicture}[manuscript diagram, x=1cm, y=1cm]
+% The estate of 1603: the two sevenths that yield the legacies, and the five
+% sevenths that belong to the heirs.
+\path[accent wash] (0,0) rectangle (.774,.85);
+\path[accent wash] (.774,0) rectangle (1.182,.85);
+\path[area wash] (1.182,0) rectangle (1.886,.85);
+\path[area wash] (1.886,0) rectangle (6.6,.85);
+\draw[outline] (0,0) rectangle (6.6,.85);
+\draw[construction] (.774,0) -- (.774,.85) (1.182,0) -- (1.182,.85)
+  (1.886,0) -- (1.886,.85);
+\node[font=\scriptsize] at (.387,.42) {$188$};
+\node[font=\scriptsize] at (.978,.42) {$99$};
+\node[font=\scriptsize] at (1.534,.42) {$171$};
+\node[font=\scriptsize] at (4.243,.42) {$1145$};
+% Division of the estate into two and five sevenths.
+\draw[construction] (0,1.0) -- (0,1.15) (1.886,1.0) -- (1.886,1.15)
+  (6.6,1.0) -- (6.6,1.15);
+\draw[construction] (0,1.075) -- (1.886,1.075) (1.886,1.075) -- (6.6,1.075);
+\node[font=\scriptsize, above] at (.943,1.15) {two sevenths: $458$};
+\node[font=\scriptsize, above] at (4.243,1.15) {five sevenths: $1145$};
+% Return of the hundred and seventy-one to the heirs.
+\node[font=\scriptsize, align=center, below] at (3.3,-.12)
+  {the $171$ between them returns to the heirs;\\$1145+171=1316$, seven shares of $188$};
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+% Persian PDF 115.
+\begin{tikzpicture}[manuscript diagram, x=.58cm, y=.58cm]
+% Each horizontal side consists of 13 plus 3, not 13 in total.
+\path[area wash] (3,0) rectangle (16,4);
+\draw[outline] (0,0) -- (16,0) -- node[midway,sloped,below] {$5$} (19,4)
+  -- (3,4) -- node[midway,sloped,above] {$5$} cycle;
+\draw[construction] (3,0) -- node[midway,right] {$4$} (3,4)
+  (16,0) -- node[midway,left] {$4$} (16,4);
+\node[below] at (1.5,0) {$3$}; \node[above] at (17.5,4) {$3$};
+\node[above] at (9.5,4) {$13$}; \node[below] at (9.5,0) {$13$};
+\node[area name] at (9.5,2) {Rhomboid};
+\end{tikzpicture}

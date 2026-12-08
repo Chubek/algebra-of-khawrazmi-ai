@@ -1,0 +1,18 @@
+% Editorial diagram for Persian PDF 61 (printed 58); no source figure is copied.
+\begin{tikzpicture}[manuscript diagram, x=.36cm, y=.36cm]
+% Four partial products of ten plus a thing, multiplied by itself.
+\fill[area wash] (0,0) rectangle (10,10);
+\fill[accent wash] (10,0) rectangle (15,10);
+\fill[accent wash] (0,10) rectangle (10,15);
+\fill[area wash] (10,10) rectangle (15,15);
+\draw[outline] (0,0) rectangle (15,15);
+\draw[construction] (10,0) -- (10,15) (0,10) -- (15,10);
+\node[area name] at (5,5) {100};
+\node[area name, align=center] at (12.5,5) {ten\\things};
+\node[area name, align=center] at (5,12.5) {ten\\things};
+\node[area name, align=center] at (12.5,12.5) {a\\square};
+\node[below] at (5,0) {ten};
+\node[below] at (12.5,0) {a thing};
+\node[left] at (0,5) {ten};
+\node[left] at (0,12.5) {a thing};
+\end{tikzpicture}

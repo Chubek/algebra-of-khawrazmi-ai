@@ -1,0 +1,8 @@
+% Persian PDF 117.
+\begin{tikzpicture}[manuscript diagram, x=.56cm, y=.56cm]
+\coordinate (apex) at (5,{sqrt(75)});
+\path[area wash] (0,0) -- (5,0) -- (apex) -- cycle;
+\draw[outline] (0,0) -- node[midway,sloped,above] {$10$} (apex)
+  -- node[midway,sloped,above] {$10$} (10,0) -- node[below] {$10$} cycle;
+\draw[measured] (5,0) -- node[pos=.28,right] {$\sqrt{75}$} (apex);
+\end{tikzpicture}

@@ -1,3 +1,6 @@
+# Base must be kept
+!algebra-of-khawrazmi-*.pdf
+
 # LaTeX files that are generated during compilation
 *.aux
 *.toc
@@ -239,3 +242,5 @@ Thumbs.db
 
 # LaTeX compiler cache
 *.cache
+
+build/

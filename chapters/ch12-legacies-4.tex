@@ -1,0 +1,432 @@
+% Worker 12 assignment: Persian printed pages 157-172, PDF pages 160-175.
+% Primary source: algebra-of-khawrazmi-fa.pdf
+% Witness: algebra-of-khawrazmi-en.pdf (F. A. Rosen, 1831)
+% See AGENTS.md, AUTHORING.md and editorial/house-style.md.
+% Do not run make/latexmk in the shared tree.
+% Sections: Book of Legacies, chapters 7-8 (bequests of dirhams; the supplement).
+\AKHChapter{legacies-4}{The Book of Legacies: Bequests of Dirhams; The Supplement}
+
+\AKHSourcePage{160}{157}
+\AKHParagraph{legacies-4-157-01}
+\textbf{Chapter: bequest of dirhams.}\quad
+A man dies leaving four sons. He bequeaths to one man a son's share,
+a quarter of what remains of the third after that share, and one dirham
+in addition.\AKHTranslatorNote{Throughout this chapter
+\AKHTranslit{māl} is the estate left by the deceased, not the algebraic
+``square''; \AKHTranslit{thulth}, ``the third'', is the bequeathable third of
+the estate, and \AKHTranslit{sahm}, ``share'', is one son's portion of it.}
+
+\begin{AKHModern}
+  The Persian edition prints the solution of this problem in a footnote, with
+  the share of one son as $x$, the dirham as $D$, and the estate taken as $1$:
+  \begin{AKHEquation}{legacies-4-158-eq1}
+    \begin{AKHAligned}
+      x+\tfrac14\bigl(\tfrac13-x\bigr)+D
+        &= \tfrac34 x+\tfrac1{12}+D,\\
+      1-x-\tfrac14\bigl(\tfrac13-x\bigr)-D
+        &= 4x
+        \;\Longrightarrow\; \tfrac{11}{12}-D=\tfrac{19}{4}x,\\
+      x &= \tfrac{11}{57}\,\text{(estate)}-\tfrac{12}{57}D .
+    \end{AKHAligned}
+  \end{AKHEquation}
+\end{AKHModern}
+
+\AKHParagraph{legacies-4-157-02}
+The way to solve it is this: we take a third of the estate and subtract one
+share from it, and there remains the third minus one share. Then we set aside
+a quarter of what remains --- its amount being a quarter of the third minus a
+
+\AKHSourcePage{161}{158}
+\AKHParagraph{legacies-4-158-01}
+quarter of a share --- over and above one dirham. What remains is three quarters of a third of the estate, which is a quarter of
+the estate minus three quarters of a share minus one dirham. We then add it to
+two thirds of the estate, and the result is eleven parts of twelve parts of the
+estate minus three quarters of a share and minus one dirham, which equals four
+shares. We restore it with three quarters of a share and one dirham, and the
+result is: eleven parts of twelve parts of the estate equal four shares and
+three quarters of a share, plus one dirham. This estate we complete, that is,
+to the number of shares we add one dirham and one part of eleven parts; the
+result is an estate equal to five shares and two parts of eleven parts of a
+share, plus one dirham and one part of eleven parts of a dirham.
+
+\AKHParagraph{legacies-4-158-02}
+But if you want that one dirham to come out whole, do not complete the estate;
+rather, drop one of the eleven together with that dirham, and divide the
+remaining ten by the number of shares, which is four shares and three quarters
+of a share; the quotient comes to two and one nineteenth of a dirham.
+\AKHUnclear{PDF 161, division clause}{the quotient is printed as ``two and one
+nineteenth''; ten divided by four and three quarters is two and two
+nineteenths, and the next clause gives the share as two and two nineteenths. Rosen, printed p.~117 (PDF 137), also gives two and two nineteenths}
+Then suppose the estate to be twelve, and the share to be two shares and two
+nineteenths of a share. And if you want to obtain the share whole, complete
+and restore the estate as it stands; then the amount of the dirham will be
+eleven parts of the estate.
+\AKHUnclear{PDF 161, end of first problem}{the printed expression ``eleven parts of the estate'' and its intended meaning remain unclear; Rosen, printed p.~118 (PDF 138), similarly reads ``eleven of the capital''}
+
+
+
+\AKHParagraph{legacies-4-158-03}
+If a man has five sons, and he bequeaths to a man the measure of the share of
+one of them, and over and above that a third of what remains of the third, and
+also one dirham, and then
+
+\AKHSourcePage{162}{159}
+\AKHParagraph{legacies-4-159-01}
+a quarter of what remains of the third after that, over and above one dirham.
+Take the third and subtract one share from it; there remains the third minus
+one share; then subtract from the remainder a third of the third minus a
+third of a share. Then subtract one
+dirham from the remainder, and there remains two thirds of a third minus two
+thirds of a share and minus one dirham; then subtract a quarter of the
+remainder --- which will be one part of six parts of the third, minus a sixth
+of a share and minus a quarter of a dirham --- then subtract one more dirham
+from it, and the remainder is half of the third minus half a share, minus one
+dirham and three quarters of a dirham.
+
+\begin{AKHEditorialNote}
+The first subtraction removes one third of the remainder just described.
+Rosen, printed p.~118 (PDF 138), also gives a third of the third less a
+third of the share.
+\end{AKHEditorialNote}
+
+\AKHParagraph{legacies-4-159-02}
+Add two thirds of the estate to it, and the result is: five sixths of the
+estate minus half a share and minus one dirham and three quarters of a
+dirham, which equals five shares. Then restore it with half a share and with
+one dirham and three quarters of a dirham, and the result is: five sixths of
+the estate equals five shares and a half share, plus one dirham and three
+quarters of a dirham. Then complete the estate as it stands --- that is, add to
+the number of shares, by the measure of one fifth of them, and likewise to the
+dirhams ---
+
+\begin{AKHModern}
+  The edition's footnote works the same double bequest with the share as $x$
+  and the dirham as $D$. As printed it reads
+  \begin{AKHEquation}{legacies-4-159-eq1}
+    \begin{AKHAligned}
+      \text{first legacy} &= x+\tfrac13\bigl(\tfrac13-x\bigr)+D
+        = \tfrac23x+\tfrac19+D,\\
+      \text{second legacy} &=
+        \tfrac14\bigl(\tfrac13-\tfrac23x-\tfrac19-D\bigr)+D,\\
+      \text{both legacies} &= \tfrac12x+\tfrac74D+\tfrac16,\\
+      5x &= 1-\tfrac12x-\tfrac74D-\tfrac16
+        \;\Longrightarrow\; x=\tfrac{10}{66}-\tfrac{21}{66}D .
+    \end{AKHAligned}
+  \end{AKHEquation}
+\end{AKHModern}
+
+\AKHSourcePage{163}{160}
+\AKHParagraph{legacies-4-160-01}
+the result is an estate equal to six shares and three fifths of a share, plus
+two dirhams and one tenth of a dirham. Assume each share to be ten and the
+dirham ten; the estate will then be eighty-seven parts. If you want the dirham
+to come out whole, first take the third and subtract a share from it, leaving
+the third less one share. Assume the third to be seven and a half. Set aside a
+third of what you have, that is, a third of the third; there remain two thirds
+of the third less two thirds of a share, or five dirhams less two thirds of a
+share. Remove one for the dirham: four dirhams less two thirds of a share
+remain. Set aside a quarter of what you have, namely one part less one sixth
+of a share, and remove one part for the dirham; two parts less half a share
+remain. Add the two thirds of the estate, which are fifteen, and the result is
+seventeen less half a share, equal to five shares. Restore it by half a share
+and add that to the five: seventeen equals five shares and a half. Divide
+seventeen by five and a half; the share is three dirhams and one eleventh,
+and the third is seven and a half.
+
+\AKHParagraph{legacies-4-160-02}
+If a man has four sons and bequeaths to one man the share of one of the sons,
+less a quarter of what remains of the third after the share, plus one dirham,
+and to another a third of what remains of the third, plus
+
+\AKHSourcePage{164}{161}
+\AKHParagraph{legacies-4-161-01}
+one dirham: since the bequest is from the third, take a third of the estate
+and subtract one share, leaving a third less one share. Add to what you have a
+quarter of it; the sum is a third and a quarter of a third less one share and
+one quarter of a share. Subtract the dirham; the remainder is a third and a
+quarter of a third less a dirham and less one share and a quarter. Then
+subtract a third of the remainder for the second bequest; of the third there
+remain five sixths of the third of the estate less two thirds of a dirham and
+less five sixths of a share. Subtract another dirham; there remain five
+ eighteenths of the estate less one dirham and two thirds and less five sixths
+of a share.
+
+\AKHParagraph{legacies-4-161-02}
+Add two thirds of the estate to this; the sum is seventeen eighteenths of the
+estate less one dirham and two thirds and less five sixths of a share, equal
+to four shares. Restore it by what is deficient and add the same to the
+shares; the result is:
+
+\begin{AKHModern}
+  The Persian edition's footnote sets a son's share equal to $x$ and a dirham to
+  $D$, and prints:
+  \begin{AKHEquation}{legacies-4-161-eq1}
+    \begin{AKHAligned}
+      \text{first legacy}&=x-\tfrac14(\tfrac13-x)+D=\tfrac54x-\tfrac1{12}+D,\\
+      \text{second legacy}&=\tfrac13(\tfrac13-\tfrac54x-D+\tfrac1{12})+D,\\
+      \text{both legacies}&=\tfrac{10}{12}x+\tfrac53D+\tfrac1{18},\\
+      1-(\tfrac{10}{12}x+\tfrac53D+\tfrac1{18})&=4x,
+      \quad x=\tfrac{17}{87}-\tfrac{30}{87}D.
+    \end{AKHAligned}
+  \end{AKHEquation}
+\end{AKHModern}
+
+\AKHSourcePage{165}{162}
+\AKHParagraph{legacies-4-162-01}
+seventeen eighteenths of the estate equal four shares and five sixths of a
+share, plus one dirham and two thirds. Complete the estate: add one seventeenth
+of the four shares and five sixths, and likewise one seventeenth of the one
+dirham and two thirds. Then assume the share to be seventeen and the dirham
+seventeen; the estate will be one hundred and seventeen. If you want the
+dirham to come out whole, proceed as I have described to you, and God willing
+you will reach the result.
+
+\AKHParagraph{legacies-4-162-02}
+If a man has three sons and two daughters, and bequeaths to one man the share
+of a daughter and a dirham, to another a fifth of what remains of a quarter
+and a dirham, to another a quarter of what remains of the third after all that,
+plus a dirham, and to another an eighth of the whole estate, and the heirs
+accept it: the solution is this. Obtain the dirham whole ---
+\AKHUnclear{PDF 165, second bequest}{The Persian text and Rosen, printed
+p.~122 (PDF 142), give a quarter here; the Persian footnote instead uses a
+third. The Persian text's wording is retained.}
+
+\begin{AKHModern}
+The Persian edition's footnote sets a daughter's share equal to $x$ and a
+dirham equal to $D$. It prints the first legacy as $x+D$, the second as
+$\tfrac15(\tfrac13-x-D)+D$, the third as
+$\tfrac14(\tfrac13-x-D-\tfrac1{15}+\tfrac15x+\tfrac15D-D)+D$,
+and the fourth as $\tfrac18$. It gives their sum as
+$\tfrac{59}{240}+\tfrac{12}{20}x+\tfrac{47}{20}D$, and concludes that
+$1-\text{sum}=8x$, hence $x=\tfrac{181}{2064}-\tfrac{564}{2064}D$.
+\end{AKHModern}
+
+\AKHSourcePage{166}{163}
+\AKHParagraph{legacies-4-163-01}
+that is, in such an equation it is better for the dirham to be whole. Take a
+quarter of the estate and mark it: if the estate is twenty-four, suppose the
+quarter to be six. Subtract one share from the quarter, leaving six less a
+share; then subtract one dirham, leaving five less a share. Set aside a fifth
+of the remainder, and four less four fifths of a share remain. Subtract another
+dirham and three less four fifths of a share remain. You know that the bequest
+from the quarter is three and four fifths of a share.\AKHUnclear{PDF 166,
+bequest from the quarter}{The Persian prints ``three and four fifths of a
+share''; Rosen, printed p.~123 (PDF 143), has three dirhams less four fifths
+of a share. The following subtraction also uses the latter.}
+
+Return to the third, which is eight, and subtract three less four fifths of a
+share, leaving five less four fifths of a share. Subtract a quarter of that
+and one dirham for the bequest, and two and three quarters less three fifths
+of a share remain. Subtract the eighth of the estate, which is three; after
+the third there remains a quarter of a part and three fifths of a share.
+Return to the two thirds of the estate, which are sixteen, and subtract a
+quarter of a part and three fifths of a share; the remaining estate is fifteen
+and three quarters less three fifths of a share. Restore it by three fifths of
+a share and add this to the eight shares: fifteen and three quarters equal
+eight shares and three fifths. Divide the one by the other; the quotient is the
+share, and the estate is twenty-four. Each daughter receives one share and
+one hundred and forty-three parts of one hundred and seventy-two parts of a
+share.\AKHUnclear{PDF 166, daughter's result}{The Persian labels the unit a
+share; Rosen, printed p.~123 (PDF 143), gives one dirham and 143/172 of a dirham.}
+
+\AKHParagraph{legacies-4-163-02}
+If you wish the shares to come out whole, take a quarter of the estate
+
+\AKHSourcePage{167}{164}
+\AKHParagraph{legacies-4-164-01}
+and subtract one share, leaving a quarter of the estate less one share. Then
+subtract a dirham. Subtract a fifth of what remains of the quarter, namely a
+fifth of a quarter of the estate less a fifth of a share and a fifth of a
+dirham; subtract another dirham. Four fifths of a quarter less four fifths of
+a share and less one dirham and four fifths remain. Thus the bequest from the
+quarter is twelve parts of two hundred and forty parts of the estate, and four
+fifths of a share, and one dirham and four fifths.
+
+Take the third, which is eighty, and subtract from it twelve and four fifths of
+a share and one dirham and four fifths; then subtract a quarter of what
+remains and one dirham. Of the third there remain fifty-one less three fifths
+of a share and less two dirhams and seven twentieths. Subtract the eighth of
+the whole estate, which is thirty; there remain twenty-one less three fifths
+of a share and less two dirhams and seven twentieths, together with two thirds
+of the estate, equal to eight shares. Restore it by what is deficient and add
+it to the eight shares: one hundred and eighty-one parts of two hundred and
+forty parts of the estate equal eight shares and three fifths of a share and
+two dirhams and seven twentieths. Now complete the estate by adding fifty-nine
+parts of one hundred and eighty-one to what you have. The amount of a share
+will then be three hundred and sixty-
+
+\AKHSourcePage{168}{165}
+\AKHParagraph{legacies-4-165-01}
+two, the dirham three hundred and sixty-two, and the estate five thousand two
+hundred and fifty-six. The bequest from the quarter is one thousand two hundred
+and four, that from the third four hundred and ninety-nine, and the eighth six
+hundred and fifty-seven.\AKHTranslatorNote{Rosen, printed p.~125 (PDF 145),
+notes that the amount from the quarter is the sum of the first two legacies,
+not the first legacy alone.}
+
+\AKHSourcePage{169}{166}
+\AKHParagraph{legacies-4-166-01}
+\textbf{Chapter: supplementation.}\quad
+A woman died leaving eight daughters, her mother, and her husband. She
+bequeathed to one man the amount needed to supplement a daughter's share to a
+fifth of the estate, and to another the amount needed to supplement the
+mother's share to a quarter of the estate.\AKHTranslatorNote{The Persian
+edition explains supplementation by an example: if the estate is 200, its
+fifth is 40, and after deducting a daughter's share of 11, 29 remains. Its
+quarter is 50, and after deducting the mother's share of 22, 28 remains.}
+
+\AKHParagraph{legacies-4-166-02}
+The solution is this: determine the prescribed shares; they are thirteen.
+Take an estate and subtract a fifth less one share, which is a daughter's
+portion; this is the first legacy.
+
+\AKHSourcePage{170}{167}
+\AKHParagraph{legacies-4-167-01}
+Then subtract a quarter less two shares, which is the mother's portion; this
+is the second legacy. Eleven twentieths of the estate and three shares remain,
+equal to thirteen shares. Remove three shares from the thirteen against these
+three, leaving eleven twentieths of the estate equal to ten shares. Complete
+the estate, adding nine elevenths to the ten shares; the estate equals eighteen
+shares and two elevenths of a share. Assume a share to be eleven; the estate
+will be two hundred, the share eleven, the first legacy twenty-nine and the
+second twenty-eight.
+
+\begin{AKHEditorialNote}
+The partition of the two hundred dirhams is drawn in
+\AKHFigureRef{w2-supplement-estate-200}.
+\end{AKHEditorialNote}
+\begin{AKHRedrawnFigure}{w2-supplement-estate-200}{Editorial diagram (no source figure): the estate of two hundred dirhams divided into the two supplements bequeathed and the remainder held in thirteen shares of eleven dirhams; the first supplement is a fifth of the estate less a daughter's share, the second a quarter of the estate less the mother's share.}{170}
+  \input{figures/w2-supplement-estate-200}
+\end{AKHRedrawnFigure}
+
+\AKHParagraph{legacies-4-167-02}
+If the prescribed shares remain as before and the woman bequeaths to one man
+the amount needed to supplement the husband's share to a third, to another
+that needed to supplement the mother's share to a quarter, and to a third that
+needed to supplement a daughter's share to a fifth, and the heirs accept her
+bequests: determine the prescribed shares, which are thirteen. Take an estate
+and subtract a third less three shares, the husband's portion; subtract also a
+quarter less two shares, the mother's portion; and then a fifth less one
+share, the daughter's portion. The remainder is thirteen sixtieths of the
+estate and six shares, equal to thirteen shares. Subtract six shares from
+thirteen, leaving thirteen sixtieths of the estate equal to seven shares.
+Complete the estate, that is,
+
+\AKHSourcePage{171}{168}
+\AKHParagraph{legacies-4-168-01}
+multiply the seven shares by four and eight thirteenths; the estate equals
+thirty-two shares and four thirteenths. The estate is therefore four hundred
+and twenty.\AKHTranslatorNote{Rosen, printed p.~127 (PDF 147), makes explicit
+the assumption that each share is thirteen.}
+
+\AKHParagraph{legacies-4-168-02}
+If the prescribed shares remain as before, and the woman bequeaths to one man
+the amount needed to supplement the mother's share to a quarter of the estate,
+and to another the amount needed to supplement a daughter's share to a fifth
+of what remains of the estate after the first legacy: determine the prescribed
+shares, which are thirteen. Take an estate and subtract once a quarter less
+two shares, and again a fifth of what remains less one share. Then, if you
+consider the estate remaining after the shares are deducted, it is as follows:
+
+\begin{AKHModern}
+The Persian edition gives the following modern calculation, with $x$ for the
+estate and each share taken as one:
+\begin{AKHEquation}{legacies-4-168-eq1}
+\begin{AKHAligned}
+\text{first legacy}&=\tfrac14x-2,\\
+\text{second legacy}&=\tfrac15(x-\tfrac14x+2)-1
+=\tfrac3{20}x-\tfrac35,\\
+\text{both}&=(\tfrac14x-2)+(\tfrac3{20}x-\tfrac35)
+=\tfrac25x-\tfrac{13}5,\\
+x-(\tfrac25x-\tfrac{13}5)&=\tfrac35x+\tfrac{13}5=13,\\
+\tfrac35x&=\tfrac{52}5,\qquad x=\tfrac{52}3=17\tfrac13.
+\end{AKHAligned}
+\end{AKHEquation}
+\end{AKHModern}
+
+\AKHSourcePage{172}{169}
+\AKHParagraph{legacies-4-169-01}
+three fifths of the estate plus two shares and three fifths of a share, equal
+to thirteen shares. Subtract two shares and three fifths from thirteen,
+leaving ten shares and two fifths equal to three fifths of the estate. Complete
+the estate by adding two thirds of those shares; it equals seventeen shares
+and one third. Suppose a share to be three: the estate is fifty-two, each
+share three, the first legacy seven, and the second six.
+
+\AKHParagraph{legacies-4-169-02}
+If the prescribed shares remain as before and the woman bequeaths to one man
+the amount needed to supplement the mother's share to a fifth of the estate,
+and to another a sixth of what remains of the estate: there are thirteen
+shares. Take an estate and subtract a fifth less two shares, then set aside a
+sixth of the remainder. Two thirds of the estate plus one share and two thirds
+remain, equal to thirteen shares. Subtract one share and two thirds from
+thirteen, leaving two thirds of the estate equal to eleven shares and one
+third. Complete the estate by adding half to the shares; the estate equals
+seventeen shares. Suppose the estate eighty-five and each share five: the
+first legacy is seven, the second thirteen, and sixty-five remain for the
+other heirs.
+
+\AKHSourcePage{173}{170}
+\AKHParagraph{legacies-4-170-01}
+If the prescribed shares remain as before and the woman bequeaths to a man the
+amount needed to supplement the mother's share to a third of the estate, less
+the amount needed to supplement a daughter's share to a quarter of what
+remains of the estate after that supplement: there are thirteen shares. Take
+an estate and subtract a third less two shares, and add to the remainder a
+quarter of it less one share. The result is five sixths of the estate and one
+share and a half, equal to thirteen shares. Subtract one and a half shares
+from thirteen; eleven and a half shares remain, equal to five sixths of the
+estate. Complete the estate by adding a fifth of the shares; the estate equals
+thirteen shares and four fifths. Suppose a share to be five: the estate is
+sixty-nine and the legacy four.
+
+\AKHParagraph{legacies-4-170-02}
+A man died leaving one son and five daughters. He bequeathed to a man the
+amount needed to supplement the son's share to a fifth and a sixth, less a
+quarter of what remains of the third after the supplement. Take a third of the
+estate and subtract a fifth and a sixth of the estate less two shares. The
+remainder is two shares less four parts of one hundred and twenty parts of the
+estate. Add to it the amount excepted, namely half a share less one part; the
+result is two shares and a half less five parts of one hundred and twenty of
+the estate. Add this to two thirds of the estate; the result is seventy-five
+parts of one hundred and twenty of the estate plus two shares and a half,
+
+\AKHSourcePage{174}{171}
+\AKHParagraph{legacies-4-171-01}
+equal to seven shares. Subtract two and a half shares from seven; the
+remainder, seventy-five parts of one hundred and twenty, equals four and a
+half shares. Complete the estate by adding three fifths to the shares; the
+estate equals seven shares and one fifth. Let one share be five: the estate
+is thirty-six, the share five, and the legacy one.
+
+\AKHParagraph{legacies-4-171-02}
+If a man's heirs are his mother, wife, and four sisters, and he bequeaths to a
+man the amount needed to supplement his wife's and sister's shares to a half,
+less one seventh of what remains of the third after the supplement, the
+solution is this.\AKHUnclear{PDF 174, statement of last problem}{The Persian
+statement prints one seventh; Rosen, printed p.~131 (PDF 151), and the
+calculation in both editions use two sevenths.}
+
+If you subtract half from a third, the remainder is one sixth, and the excepted
+amount is the wife's share plus the sister's share, which together are five
+shares. What remains of the third is five shares less one sixth of the estate;
+the two sevenths excepted are two sevenths of five shares less two sevenths of
+one sixth of the estate. The remainder is six shares and three sevenths of a
+share less one sixth of the estate and two sevenths of one sixth of the
+estate. Add two thirds of the estate; the result is nineteen forty-seconds of
+the estate plus six shares and three sevenths, equal to thirteen shares.
+Subtract these shares; nineteen parts remain, equal to six shares and four
+sevenths. Complete the estate by adding its double and four nineteenth parts;
+the estate equals fourteen shares and seventy parts of one hundred and
+thirty-three parts of a share.
+
+\AKHSourcePage{175}{172}
+\AKHParagraph{legacies-4-172-01}
+Now suppose the share to be one hundred and thirty-three; the number of the
+prescribed shares will be one thousand nine hundred and thirty-two, and one
+share will be one hundred and thirty-three. The supplement is three hundred
+and one, and the amount excepted from the third is ninety-eight. Thus the
+legacy is two hundred and three, and one thousand seven hundred and twenty-nine
+remain for the heirs.\AKHUnclear{PDF 175, estate}{The Persian calls 1,932 the
+number of prescribed shares; Rosen, printed pp.~132--133 (PDF 152--153), calls
+it the entire estate.}

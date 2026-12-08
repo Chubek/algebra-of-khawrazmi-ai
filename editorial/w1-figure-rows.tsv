@@ -1,0 +1,5 @@
+figure_id	pdf_page	original_label	english_label	verified_by
+w1-multiplication-square-sum	61	Editorial diagram; no source labels	100 / ten things (twice) / a square; sides ten and a thing	Worker W1 editorial redrawing; orchestrator merge
+w1-multiplication-difference	62	Editorial diagram; no source labels	one hundred less a square; corner square on a thing; sides ten	Worker W1 editorial redrawing; orchestrator merge
+w1-six-cases	73	Editorial diagram; no source labels	Problems 1--6 and the six cases (squares equal to roots; squares equal to a number; roots equal to a number; squares and roots equal to a number; squares and a number equal to roots; roots and a number equal to squares)	Worker W1 editorial redrawing; orchestrator merge
+w1-ten-parts	80	Editorial diagram; no source labels	ten; a thing; ten less a thing	Worker W1 editorial redrawing; orchestrator merge

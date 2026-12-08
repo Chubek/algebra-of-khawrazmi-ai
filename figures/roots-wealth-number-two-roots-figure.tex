@@ -1,0 +1,16 @@
+% Persian PDF 55.
+\begin{tikzpicture}[manuscript diagram, x=.84cm, y=.84cm]
+% JH is ten; its midpoint is at five, not at four. LK is two.
+\path[accent wash] (3,3) rectangle (5,5);
+\path[area wash] (7,0) rectangle (10,3);
+\draw[outline] (0,0) -- (10,0) -- (10,3) -- (5,3) -- (5,5) -- (0,5) -- cycle;
+\draw[construction] (0,3) -- (5,3) (5,0) -- (5,3) (3,3) -- (3,5) (7,0) -- (7,3);
+\node[above left] at (0,5) {$M$}; \node[above] at (3,5) {$L$}; \node[above right] at (5,5) {$K$};
+\node[left] at (0,3) {$H$}; \node[below] at (3,3) {$Z?$}; \node[below right] at (5,3) {\d{H}};
+\node[above] at (7,3) {$A$}; \node[right] at (10,3) {$J$};
+\node[below] at (0,0) {$N$}; \node[below] at (5,0) {\d{T}}; \node[below] at (7,0) {$B$}; \node[below] at (10,0) {$D$};
+\foreach \x/\y/\side in {4/5/below,3/4/right,5/4/left,4/3/above}
+  \node[\side] at (\x,\y) {$2$};
+\foreach \x/\y/\side in {8.5/3/below,7/1.5/right,10/1.5/left,8.5/0/above}
+  \node[\side] at (\x,\y) {$3$};
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+% Persian PDF 123.
+\begin{tikzpicture}[manuscript diagram, x=.61cm, y=.61cm]
+% Base 12, altitude 8. The square has side 24/5, not a fitted rectangle.
+\pgfmathsetmacro{\halfside}{12/5}
+\path[accent wash] (-\halfside,0) rectangle (\halfside,{2*\halfside});
+\draw[outline] (-6,0) -- node[midway,sloped,above] {$10$} (0,8)
+  -- node[midway,sloped,above] {$10$} (6,0) -- cycle;
+\draw[construction] (-\halfside,0) -- (-\halfside,{2*\halfside})
+  -- (\halfside,{2*\halfside}) -- (\halfside,0);
+\draw[construction,dashed] (0,0) -- (0,8);
+\node[below] at (-3,0) {$6$}; \node[below] at (3,0) {$6$};
+\end{tikzpicture}

@@ -1,0 +1,9 @@
+pdf_page	region	reading	decision	status
+50	translator's footnote, second line	sign following 2.5	Equality sign appears merged; flagged rather than reconstructed; compare a better scan	needs-source-check
+52	figure	four-corner completion	Four corner areas of six and a quarter complete the square; compared Persian PDF 51–53 and Rosen PDF 36–38.	resolved
+53	figure	two-strip completion	One corner of area 25. Rosen PDF 38 labels A, but the Persian figure does not show it; retained omission.	resolved
+54	first paragraph	rectangle HB is attached to AD	Persian names HB as the added parallelogram; Rosen PDF 38–39 concurs. Corrected the referent; JH is the combined length.	resolved
+55	second paragraph	add three to half the roots	Persian appears to print three although five plus two is seven; Rosen PDF 40 reads two; retain discrepancy	needs-source-check
+55	diagram and text	point Z	Body text appears to use dotted Z; diagram label resembles undotted R; check source	needs-source-check
+55	figure	two-root construction	Compared Persian PDF 54–56 and Rosen PDF 39–40. Edges and the two sets of four side labels agree with Persian; disputed crossing remains Z?.	open
+56	figure	three-root construction	Compared Persian PDF 56 and Rosen PDF 41–42: the inset square is on half HJ; its Persian label is an area, two and a quarter.	resolved

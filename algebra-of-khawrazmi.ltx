@@ -1,5 +1,8 @@
 % English translation edition root. See AGENTS.md before drafting chapters.
 \documentclass[proof]{algebra-of-khawrazmi}
+\usepackage{tikz}
+\input{figures/drawing-styles}
+\usepackage{algpseudocode}
 % Add class option "persian" only when using \AKHPersianText or AKHPersianBlock.
 \AKHPDFMetadata{The Algebra of al-Khwārizmī}{Muḥammad ibn Mūsā al-Khwārizmī}%
   {English translation project based on the Persian scanned edition}
@@ -10,9 +13,26 @@
 \input{frontmatter/edition-note}
 \tableofcontents
 \mainmatter
-\input{chapters/pilot}
+% Draft coverage: Persian printed pp. 35-176 (PDF 38-179).
+% Worker chapter files, in reading order:
+\input{chapters/ch01-intro-definition}
+\input{chapters/ch02-roots-wealth-number}
+\input{chapters/ch03-multiplication-addsub}
+\input{chapters/ch04-division-six-problems}
+\input{chapters/ch05-misc-problems-1}
+\input{chapters/ch06-misc-problems-2}
+\input{chapters/ch07-transactions-mensuration-1}
+\input{chapters/ch08-mensuration-2}
+\input{chapters/ch09-legacies-1}
+\input{chapters/ch10-legacies-2}
+\input{chapters/ch11-legacies-3}
+\input{chapters/ch12-legacies-4}
+\input{chapters/ch13-legacies-continuation}
+% Superseded by ch02; kept on disk for its paragraph-ID example:
+% \input{chapters/pilot}
 \appendix
 \input{appendices/notation}
+\input{chapters/algorithm-notes}
 \backmatter
 \input{frontmatter/references}
 \end{document}

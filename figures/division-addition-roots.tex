@@ -1,0 +1,16 @@
+% Persian PDF 70.
+\begin{tikzpicture}[manuscript diagram, x=.32cm, y=.32cm]
+% B is the common origin; encode the lengths shared by both proofs.
+\pgfmathsetmacro{\rootlength}{sqrt(200)}
+\coordinate (B) at (0,0); \coordinate (A) at (0,\rootlength);
+\coordinate (J) at (0,{\rootlength-10});
+\coordinate (D) at (-20,0); \coordinate (H) at (-\rootlength,0);
+\draw[outline] (D) -- (0,0) (B) -- (A);
+
+\coordinate (Z) at (-10,0);
+\draw[measured] (D) -- (Z);
+
+\foreach \point/\side in {D/below left,H/below,Z/below,B/below,J/right,A/above} {
+  \fill[point mark] (\point) circle[radius=1.2pt] node[\side] {$\point$};
+}
+\end{tikzpicture}

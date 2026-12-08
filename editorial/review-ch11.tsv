@@ -1,0 +1,13 @@
+pdf_page	region	reading	decision	status
+143	opening problem	Persian: two daughters; Rosen English PDF 119: one daughter	Retain Persian reading and flag discrepancy for comparison with Arabic and heirs' shares	needs-source-check
+145-146	continuation	Persian PDF 145 ends within the written number 327	Joined across the page boundary; compared Rosen English PDF 121-122	needs-render-review
+145-146	whole pages	No embedded OCR text in either PDF	Transcribed from Persian scans and compared with Rosen English PDF 121-123; independent scan review required	needs-source-check
+147-149	whole pages	Persian PDF 147-149; Rosen English PDF 124-126	Translated prose and Persian translator's two mathematical notes; no embedded OCR; verify transcription against scans	needs-source-check
+148	completion factor	Persian states add one eleventh of four and three quarters; Rosen PDF 124 says one fourth	Follow Persian, consistent with the stated result; record witness disagreement	needs-source-check
+150-152	whole pages	Persian PDF 150-152; Rosen English PDF 126-129	Translated prose and Persian notes; no embedded OCR; verify scans independently	needs-source-check
+152	footnote, last line	Persian appears to give legacies 82 and 108; formula gives 82 and 99, as does Rosen English PDF 128	Retain apparent Persian reading and flag for close review	needs-source-check
+153-154	whole pages	Persian PDF 153-154; Rosen English PDF 129-132	Translated prose and Persian note; no embedded OCR; verify scans independently	needs-source-check
+155-157	whole pages	Persian PDF 155-157; Rosen English PDF 131-134	Translated prose and Persian notes; no embedded OCR; verify scans independently	needs-source-check
+158-159	whole pages	Persian PDF 158-159; Rosen English PDF 134-136	Translated prose and Persian note; no embedded OCR; verify scans independently	needs-source-check
+159	upper calculation	Persian appears to say one sixth of one seventh, then one sixth of one eighth; Rosen PDF 135-136 has one eighth of one sixth	Retain apparent reading and flag for close review	needs-source-check
+149	middle calculation, legacy after the excepted fifth	leaving a legacy of seven and six of the third	Retain printed wording and mark it unclear in the chapter; the addition that follows gives thirty-two, which requires a legacy of six, while the Persian note gives the legacy as seven parts.	needs-source-check
