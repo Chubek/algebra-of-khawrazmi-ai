@@ -1,5 +1,12 @@
 \NeedsTeXFormat{LaTeX2e}[2020/10/01]
-\ProvidesPackage{akh-glossary}[2026/12/06 v0.1 Printed editorial glossary]
+\ProvidesPackage{akh-glossary}[2026/12/08 v0.2 Printed editorial glossary]
+% A printed glossary is a running list of terms with their English glosses.
+% Entries are keyed by a stable slug so a cross-reference to a term is
+% possible. Glossary keys use the prefix "gloss:"; \AKHTerm in a chapter
+% body uses the prefix "term:". The two namespaces are separate, so a
+% glossary entry and a body apparatus entry may share a slug safely.
+\RequirePackage{akh-links}
 \NewDocumentEnvironment{AKHGlossary}{}{\begin{description}\small}{\end{description}}
-\NewDocumentCommand\AKHGlossaryEntry{mmm}{\item[#1]\label{term:#2}#3}
+% #1 = headword (displayed), #2 = stable slug, #3 = gloss.
+\NewDocumentCommand\AKHGlossaryEntry{mmm}{\item[#1]\phantomsection\label{gloss:#2}#3}
 \endinput

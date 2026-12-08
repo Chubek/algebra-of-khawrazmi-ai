@@ -103,5 +103,35 @@ These are synthetic package regressions, not translated source material.
   \fi
   English after the Persian block.
 \fi
+The six forms must align as a list.
+\begin{center}
+\AKHSixForms{x^{2}=10x}{x^{2}=39}{10x=39}{x^{2}+10x=39}{x^{2}+39=10x}{10x+39=x^{2}}
+\end{center}
+\AKHQuadratic{1}{10}{-39}
+\AKHSquareCompletion{10}{39}
+\AKHCompleteSquare{10}{39}
+\AKHProduct{(10+x)}{(10-x)}
+\AKHCRoot[3]{27}
+\AKHNum{3.1416}
+
+% Glossary keys use the gloss: namespace and must not collide with the
+% body term namespace used by \AKHTerm.
+\begin{AKHGlossary}
+\AKHGlossaryEntry{Root}{root-probe}{A first-degree quantity.}
+\end{AKHGlossary}
+% The glossary and the body apparatus must keep independent labels: both use
+% the same slug, but the definitions must not overwrite one another.
+\AKHTerm{Term probe}{root-probe}
+\makeatletter
+\newif\ifakhlabelcollision
+\edef\akhA{\csname r@gloss:root-probe\endcsname}
+\edef\akhB{\csname r@term:root-probe\endcsname}
+\ifx\akhA\akhB
+  \global\akhlabelcollisiontrue
+\fi
+\makeatother
+\ifakhlabelcollision
+  \PackageError{support-worker1}{Glossary and term labels collided}{The two namespaces share a key.}%
+\fi
 \typeout{AKH-WORKER1: all regression assertions passed}
 \end{document}

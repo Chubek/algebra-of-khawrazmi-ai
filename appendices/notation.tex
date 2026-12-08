@@ -1,9 +1,141 @@
 \AKHAppendix{notation}{Notation and Editorial Conventions}
+These conventions are editorial. They are not a quotation from the Persian
+edition, and nothing in this appendix should be read as a translation.
+
+\AKHSection{the-three-source-kinds}{The three source kinds}
+Khwārizmī's algebra uses three kinds of quantity. The translation renders
+them as follows; each term is given on its first use in a chapter with its
+transliterated source form through \texttt{AKHTranslit\{...\}}.
+
 \begin{AKHGlossary}
-  \AKHGlossaryEntry{Root}{root}{Working English term for a first-degree quantity.}
-  \AKHGlossaryEntry{Square}{square}{Working English term for a squared quantity.}
-  \AKHGlossaryEntry{Number}{number}{Working English term for a constant quantity.}
+  \AKHGlossaryEntry{Root}{root}{\emph{jidhr}. The first-degree unknown, \(x\).
+  Working English term for a first-degree quantity.}
+  \AKHGlossaryEntry{Square}{square}{\emph{māl}, literally ``wealth'' or
+  ``property''. The square of a root, \(x^{2}\). Working English term for a
+  squared quantity.}
+  \AKHGlossaryEntry{Number}{number}{\emph{ʿadad}. A known constant, with no
+  root or square attached. Working English term for a constant quantity.}
+  \AKHGlossaryEntry{Thing}{thing}{\emph{shayʾ}. The unknown in the older
+  rhetorical phrasing, when the source reasons about ``a thing'' rather than
+  ``a root''.}
+  \AKHGlossaryEntry{Restoration}{restoration}{\emph{al-jabr}. Adding to both
+  sides of an equation the quantity that has been subtracted.}
+  \AKHGlossaryEntry{Balancing}{balancing}{\emph{al-muqābala}. Cancelling
+  like quantities on the two sides, or reducing to a normal form.}
+  \AKHGlossaryEntry{Supplement}{supplement}{\emph{takmila}. Completing the
+  square by adding the needed quantity to both sides.}
+  \AKHGlossaryEntry{Legacy}{legacy}{\emph{waṣiyya} (plural
+  \emph{waṣāyā}). A bequest.}
+  \AKHGlossaryEntry{Compensation}{compensation}{\emph{ʿuqr}. Payment or
+  compensation, in the computation-of-returns chapters.}
+  \AKHGlossaryEntry{Manumission}{manumission}{\emph{ʿitq}. The freeing of a
+  slave, in the manumission chapters.}
 \end{AKHGlossary}
-These are editorial conventions, not a quotation from the Persian edition.
-Use a consistent mapping between labels on source figures and any editorial
-redraw. Record each mapping in \texttt{editorial/figure-labels.tsv}.
+
+\AKHSection{modern-restatement}{Modern restatement}
+Where the source's verbal algebra is hard to follow, or where the Persian
+edition already prints a modern expression in a note, the translation gives
+the calculation in a separate \textsf{AKHModern} block, never inline. The
+block is editorial and is set off from the translation. It may use:
+
+\begin{itemize}
+  \item \texttt{AKHVar\{x\}} for an italic variable;
+  \item \texttt{AKHFrac\{n\}\{d\}} for a fraction, including in running text;
+  \item \texttt{AKHSqrt\{a\}} and \texttt{AKHCRoot[k]\{a\}} for a root, with an
+        optional index;
+  \item \texttt{AKHQuadratic\{a\}\{b\}\{c\}} for
+        \((a)x^{2}+(b)x+(c)=0\);
+  \item \texttt{AKHSquareCompletion\{b\}\{c\}} and
+        \texttt{AKHCompleteSquare\{b\}\{c\}} for the two stages of completing
+        the square in \(x^{2}+bx=c\);
+  \item \texttt{AKHProduct\{p\}\{q\}} for a product of two written quantities;
+  \item \texttt{AKHSixForms\{...\}} for the six
+        standard forms, one per line.
+\end{itemize}
+
+Numbered equations use the \texttt{AKHEquation} environment with a stable
+key, and are referenced with \texttt{AKHEqRef\{key\}}. Geometry uses
+\texttt{AKHSegment\{AB\}} for a segment, \texttt{AKHAngle\{A\}} for an angle, and
+\texttt{AKHArea\{A\}} for an area.
+
+\AKHSection{source-references}{Source references}
+Every source page is marked with \texttt{AKHSourcePage\{pdf\}\{printed\}}, which
+sets a stable anchor. A single page is cited as \texttt{AKHSourceRef\{pdf\}}
+and a range as \texttt{AKHSourceRange\{first\}\{last\}}. The printed page number
+follows the Persian edition's own folios and need not equal the PDF index;
+both are given. The distinction matters because the front matter of the
+Persian volume is unnumbered or differently numbered from the text pages.
+
+Paragraphs carry stable keys through \texttt{AKHParagraph\{key\}}. A key is
+formed from the chapter, the printed page, and a counter, and must not
+depend on the English pagination: for example
+\texttt{roots-wealth-number-43-02}. Paragraph anchors and the source-page
+anchors remain available even when the printed page markers are hidden.
+
+\AKHSection{unclear-readings}{Unclear readings}
+A word, letter, symbol, or number that cannot be settled from the source is
+never guessed. It is marked inline with the \verb|AKHUnclear| command, whose
+two arguments are the PDF page and region, and what is to be checked; the
+marker for the corner label on PDF 55 records the location as ``PDF 55,
+figure'' and the check as ``the corner label''. The location and the
+decision are recorded in
+\texttt{editorial/review.tsv} and in the fragment file for the chapter. A
+marker is removed only when the reading has been
+settled, and the marker is then replaced by the reading. Numbers that
+conflict with the arithmetic are preserved as printed and flagged; they are
+not silently corrected.
+
+\AKHSection{figures-and-tables}{Figures and tables}
+A genuine table is rebuilt with \texttt{AKHTable} or, when it spans pages,
+\texttt{AKHLongTable}, and is referenced with \texttt{AKHTableRef\{key\}}. A
+diagram that comes from a scan is included with \texttt{AKHSourceFigure},
+which records the source PDF page; a redraw is given with
+\texttt{AKHRedrawnFigure} and its provenance stated in the caption. Every
+original and redrawn label is crosswalked in
+\texttt{editorial/figure-labels.tsv}, which records the source label, the
+English rendering, and the worker who verified the pair. A diagram whose
+source labels could not be read is not assigned a guessed label; the row
+says so instead.
+
+Editorial diagrams that the source does not contain are captioned as such
+and begin with the words ``Editorial diagram''. Their page number keys them
+to the passage they illustrate but does not assert a facsimile of a scan.
+
+\AKHSection{units-and-numbers}{Units and numbers}
+Units are kept as written: \emph{dirham}, \emph{dīnār}, \emph{qīrāṭ},
+\emph{ḥabba}, and the measures used in the mensuration chapters. They are
+not converted to modern units. Fractions are reproduced in the source's own
+rhetorical form in the translation body (``three eighths'') and in modern
+form only inside \textsf{AKHModern} blocks. Numbers are never rounded or
+corrected. A mixed quantity such as ``twenty and a quarter'' is written
+either in words or with \texttt{Mixed{whole}{n}{d}}, as the surrounding
+text requires.
+
+\AKHSection{names-and-dates}{Names and dates}
+Names are transliterated consistently; \texttt{Khawrazmi} and
+\texttt{FullName} provide the standard forms and are used in the title
+page and metadata. Historical dates carry a qualifier through
+\texttt{AKHDateCE}, \texttt{AKHDateAH}, or \texttt{AKHApproxDate}, since a
+copying date is not the date of composition. The colophon date in this
+edition is a copying date and is identified as such.
+
+\AKHSection{editorial-apparatus}{Editorial apparatus}
+A translator's note, which records the Persian translator's own
+commentary, uses \texttt{AKHTranslatorNote}. An editorial note, which is the
+translator's or editor's addition, uses \texttt{AKHEditorialNote} and is
+distinct from the translation. A reading with an alternate rendering uses
+\texttt{AKHVariant\{location\}\{reading\}\{alternative\}}. Supplied or corrected
+wording uses \texttt{AKHSupplied\{...\}} or \texttt{AKHSic}; an omission is
+marked with \texttt{AKHOmitted\{...\}}; an illegible passage with
+\texttt{AKHLacuna\{location\}\{description\}}.
+
+\AKHSection{a-note-on-the-witness-editions}{A note on the witness editions}
+The primary source is the Persian translation. Frederic Rosen's 1831
+English edition is used as a witness for technical wording, numbers, and
+units, and is cited inline when it supports or differs from the Persian.
+Where the two disagree, the Persian is retained and the difference is
+recorded; where the Persian is genuinely ambiguous, Rosen may be used to
+interpret a damaged passage, and the witness is credited in the note. The
+Arabic original behind Rosen is consulted only when both translations are
+unclear.
+\end{document}

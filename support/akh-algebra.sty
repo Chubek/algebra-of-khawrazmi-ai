@@ -1,6 +1,28 @@
 \NeedsTeXFormat{LaTeX2e}[2020/10/01]
-\ProvidesPackage{akh-algebra}[2026/12/06 v0.1 Editorial polynomial forms]
+\ProvidesPackage{akh-algebra}[2026/12/08 v0.2 Editorial polynomial forms]
+% Editorial notation for the three source kinds (root, square, number) and
+% for the standard completing-the-square steps. These are convenience
+% macros only; the translation body keeps the source's rhetorical algebra
+% and uses these where an expression is actually displayed.
 \RequirePackage{amsmath}
+% A general quadratic written as one equation: #1 = x^2 coefficient,
+% #2 = x coefficient, #3 = constant.
 \NewDocumentCommand\AKHQuadratic{mmm}{\ensuremath{(#1)x^2+(#2)x+(#3)=0}}
+% Completing the square for x^2 + bx = c: (#1) is b and (#2) is c.
 \NewDocumentCommand\AKHSquareCompletion{mm}{\ensuremath{\left(x+\frac{#1}{2}\right)^2=#2+\left(\frac{#1}{2}\right)^2}}
+% The completed form itself: (x + b/2)^2 = c + (b/2)^2.
+\NewDocumentCommand\AKHCompleteSquare{mm}{\ensuremath{\left(x+\frac{#1}{2}\right)^2=#2+\frac{#1^{2}}{4}}}
+% A product of two written quantities, in display style.
+\NewDocumentCommand\AKHProduct{mm}{\ensuremath{(#1)(#2)}}
+% The six standard forms, one per row. #1--#3 are the two-kind forms and
+% #4--#6 the compound forms, each as a LaTeX expression.
+\NewDocumentCommand\AKHSixForms{mmmmmm}{%
+  \ensuremath{\begin{aligned}
+    & #1 && \text{(squares and roots equal a number)}\\
+    & #2 && \text{(squares and a number equal roots)}\\
+    & #3 && \text{(roots and a number equal squares)}\\
+    & #4 && \text{(a square and roots equal a number)}\\
+    & #5 && \text{(a square and a number equal roots)}\\
+    & #6 && \text{(roots and a number equal squares)}
+  \end{aligned}}}
 \endinput

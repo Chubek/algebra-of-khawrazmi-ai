@@ -1,7 +1,16 @@
 \NeedsTeXFormat{LaTeX2e}[2020/10/01]
-\ProvidesPackage{akh-math-notation}[2026/12/06 v0.1 Common formula notation]
+\ProvidesPackage{akh-math-notation}[2026/12/08 v0.2 Common formula notation]
+% Small, always-available math helpers. Every command is safe in text mode
+% and expands to math only where an expression is wanted.
 \RequirePackage{amsmath}
+% A single italic variable.
 \NewDocumentCommand\AKHVar{m}{\ensuremath{\mathit{#1}}}
+% A displayed fraction that also works in running text.
 \NewDocumentCommand\AKHFrac{mm}{\ensuremath{\frac{#1}{#2}}}
+% A square root, with an optional index through the amsmath\sqrt form.
 \NewDocumentCommand\AKHSqrt{m}{\ensuremath{\sqrt{#1}}}
+% A root of a given index, e.g. \AKHCRoot[3]{8}.
+\NewDocumentCommand\AKHCRoot{O{}m}{\ensuremath{\sqrt[#1]{#2}}}
+% A decimal numeral kept in a fixed-width font so column alignment holds.
+\NewDocumentCommand\AKHNum{m}{\ensuremath{\mathsf{#1}}}
 \endinput
