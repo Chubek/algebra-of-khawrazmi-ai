@@ -4,8 +4,11 @@ import io, os, re, sys
 # Recorded from the source-page review when the seam was checked against the
 # Persian scan.
 CONTINUATION_OF = {
-    # PDF 187 ends "For the heirs"; PDF 188 begins "there remain a hundred
-    # and sixty dirhams, twice the legacy." See editorial/review-ch14.tsv.
+    # PDF 187 ends "...debt of two hundred dirhams out of this. For the
+    # heirs," and PDF 188 begins "there remain a hundred and sixty dirhams,
+    # twice the legacy." The sentence genuinely spans the source page break
+    # (see editorial/review-ch14.tsv); the wording is checked at the join and
+    # the exception is recorded here so the check does not silently fail.
     'ch14-manumission.tex': 'ch14-manumission-continuation.tex',
 }
 
